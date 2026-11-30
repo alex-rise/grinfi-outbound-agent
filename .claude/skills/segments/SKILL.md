@@ -796,6 +796,18 @@ And after all four: **check each person's profile live before delivery.** It
 costs a fraction of a percent of the collection and it is the only thing that
 tells "they changed jobs" apart from "this was never their company".
 
+**A sample sent to a prospect carries a proof sentence for every fact.**
+Person, title, company, amount, date, city, headcount: each one is on a page
+someone opened, and the sentence that says it is copied next to the row. A
+fact without its sentence is cut, not rounded. Two traps did it in one batch:
+a helper's location field holds the PERSON's city, and it was written as the
+company's (an investment bank and a neobank both moved to the city one
+employee lives in); and a team size no source stated was added to make a line
+read better. Sources that disagree on a number mean the number stays out.
+Before the search, open the prospect's own site: a services page often says in
+plain words who is not a fit, and examples from exactly that group were sent
+once because nobody looked.
+
 ## Buy the pool in chunks, and collect by the filter's own bands
 
 Three rules measured on two hand-built lists of 120 rows, where the cost per

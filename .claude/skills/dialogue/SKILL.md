@@ -685,3 +685,16 @@ answered that outreach was not for him and monitoring was "not in the
 proposal". Now: the reply that saved it named only the monitoring, in the
 body, with what it tracks, how many requests a month, the price, and a trial
 we set up.
+
+## Added 2026-11-30: one reply, one product, its own link
+
+When a business sells two tools - one that finds who to write to and one that
+sends from the user's accounts - a reply names the one the lead asked about
+and links to that one. A question about the safety of the user's accounts is
+about the sending tool: answer with how it protects the accounts and link its
+trial. Was: a reply described the sending tool's account protection and closed
+with the finding tool's trial link; the owner could not tell what was being
+sold, and neither could the lead. The whole range goes out only when the lead
+asks what there is or how to work together. And a bare greeting after an
+accepted invite is not a question: let the sequence send its next step instead
+of writing by hand.
