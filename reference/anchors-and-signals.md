@@ -214,6 +214,22 @@ take the same need from sources where the author is visible: company job
 posts and public posts. Never name the marketplace in a message to someone
 found through it.
 
+A tool sold to people who buy ad traffic for affiliate offers is almost
+never asked for by name; its buyer shows up asking for something else.
+Measured over 30 days in seven affiliate Telegram chats for an app-rental
+service: 169 posts carried the tool's own words (app, PWA, in-app, UAC),
+nearly all vacancies that list the tool as a perk, advertisers and
+competitors selling apps - one or two real asks a month. The same chats
+with "looking for offers / brands / an advertiser" gave about 550 posts;
+of 56 read by hand, 15 were media buyers or teams announcing themselves
+with their traffic source ("we run FB and in-app, looking for brands on
+these countries"), 9 were the opposite side. In that slang the side
+flips on one word: "looking for an advertiser" is someone who owns
+traffic, "direct advertiser, looking for traffic" is the brand. Was:
+listen for the tool's name. Now: listen for buyers looking for offers,
+keep those who name a source the tool serves, drop brands, SEO and
+influencer traffic, and job seekers.
+
 ## A new head of the buying function as a source
 
 When a company gets a new head of the function that buys what the seller sells (a new CTO for a development studio, a new head of marketing for an agency, a new head of procurement for a manufacturer), that person usually reviews vendors in their first months. The start date is on the profile, so it is a dated event (anchor A), and unlike public requests it exists in volume in almost every niche.
