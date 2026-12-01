@@ -230,6 +230,19 @@ listen for the tool's name. Now: listen for buyers looking for offers,
 keep those who name a source the tool serves, drop brands, SEO and
 influencer traffic, and job seekers.
 
+On a marketplace, a seller's «we import directly» line is not proof of
+import. Measured for a freight forwarder looking for sellers who bring goods
+from China themselves: in one search batch 74% of the marker hits were one
+template text («direct import, we supply the goods ourselves»). Resellers
+copy it from a supplier feed, together with the supplier's SKU prefixes.
+The proof that held was the label field the law requires on imported goods:
+«Importer: <legal entity>, address». It names the real importer even when a
+reseller lists the product. That entity resolves in the company registry to
+a code, a director and often a phone. Was: trust a seller's own-import
+claim. Now: drop text that repeats across many shops, start from the
+importer-of-record field on the product card, and treat a claim without it
+as medium strength.
+
 ## A new head of the buying function as a source
 
 When a company gets a new head of the function that buys what the seller sells (a new CTO for a development studio, a new head of marketing for an agency, a new head of procurement for a manufacturer), that person usually reviews vendors in their first months. The start date is on the profile, so it is a dated event (anchor A), and unlike public requests it exists in volume in almost every niche.
