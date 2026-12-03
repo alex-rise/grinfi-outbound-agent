@@ -94,6 +94,18 @@ security and technology heads of such firms in eight European countries
 counted about two thousand, so two senders cover it in a quarter - write
 fewer messages, each on its own dated reason.
 
+**Check the client's own pain claim against the targets before writing on
+it.** Was: the client's brief said institutions re-bind a new phone with an
+SMS code, a call or a branch visit, and the first message was built on that.
+The help pages of thirteen apps said otherwise: nine already used a selfie
+or an ID check, two banks used SMS only, none sent anyone to a branch. The
+same pass found competitors already selling the client's "unique" recovery
+method, and two of the client's regulatory triggers misdated or overstated.
+Now: before the first message, open the help or product pages of a dozen
+targets and the claims' primary sources; write the pain only to the rows
+where that company's own page shows it, quote it, and hand the client a
+"claim / what we found / what changes" table with the proposal.
+
 ## The hiring question
 
 Ask "who is being hired?" before calling a vacancy a signal. It is a
