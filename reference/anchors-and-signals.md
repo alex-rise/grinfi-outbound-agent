@@ -77,6 +77,23 @@ deadline in the first pass. Now: tenders by code first, then project news
 (permits, groundbreakings) with the architect or developer named, and the
 social monitor only for the rare direct post.
 
+### Selling a security product to banks and fintechs: registers and migrations, not complaints
+
+Was: public customer complaints (app reviews, review sites, forums about
+being locked out or re-activating on a new phone) were planned as the main
+signal for an authentication product. Checked on about ten mid-size banks
+over three months, only one had two or more fresh complaints of that kind;
+the rest were about frozen accounts or support waits. Now: the regular,
+dated signals come first. A new licence in a regulator's register (e-money,
+payment institution, crypto) means a young fintech building its stack now;
+a move to a new core or banking platform, and a merger, mean every customer
+enrols a device again. A platform or integrator that just announced a new
+bank client is a partner lead with the same reason. Complaints stay as a
+line for the one bank that has them. The market is also narrow: the
+security and technology heads of such firms in eight European countries
+counted about two thousand, so two senders cover it in a quarter - write
+fewer messages, each on its own dated reason.
+
 ## The hiring question
 
 Ask "who is being hired?" before calling a vacancy a signal. It is a
