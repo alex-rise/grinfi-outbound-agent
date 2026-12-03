@@ -283,6 +283,19 @@ site, a public feed.
   flags, surnames, company names, Latin letters in a Cyrillic message,
   or the wrong language's spelling of the name). Before the flow starts,
   list the distinct values and read them.
+- **A line about your shared history is checked in every system you
+  ever wrote from.** "We never talked" or "first time writing" is true
+  only after the history of the old tool, the new tool and the inbox
+  all say so. Was: a first-circle chain opened with "we've been
+  connected for a while but never actually talked", built on the new
+  tool's history alone; the move from the old tool had not carried
+  messages over, so people we had written to, and one who had got our
+  goodbye message weeks before, read that line, and two said so within
+  half an hour. Now: the opening claims only what is true for every
+  record ("we've been connected here for a while"), and before the
+  start each record is checked against the old tool's messages: replied
+  before, written to in the last 60 days or sent a goodbye goes out of
+  the chain.
 - **Count on the records you will send to.** Big brands, foreign
   publishers and public bodies leave at the judge; their fill rate says
   nothing about the list that goes out. On one measured list two records
