@@ -184,6 +184,23 @@ how 12 teams split this, want it?").
 Never invent the observation. An unsent message beats a message with fake
 personalisation.
 
+**A category label is not an opening, and neither is a guess about how
+they work.** "Writing to companies that sell their own product", "to
+agencies that find clients themselves rather than wait for referrals",
+"most of your clients probably come from referrals" - the first fits
+anyone, the other two tell the reader something about their own business
+that is often wrong. Was: thousands of first messages opened that way,
+and an outreach agency owner - squarely the audience - answered "I am not
+your target". Now: one plain fact about what their company does and for
+whom, taken from the profile we read when we collected the list ("saw
+your studio builds sites for e-commerce brands"), every word traceable to
+that profile and checked against it by a second pass. Use the data read
+at collection time, not an old CRM card, which drifts. Where the profile
+says nothing concrete, fall back to a bare segment line with no claim in
+it ("writing to consulting firms in Spain"). Skip people at very large
+companies: telling an employee what their 10,000-person employer does
+reads as filler.
+
 **Greet them first, always.** The anchor is the first sentence, not the
 first line: above it goes a plain greeting with the person's name. This
 holds for the opening message, and it holds again for any message that
