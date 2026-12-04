@@ -193,6 +193,17 @@ brisk while writing and abrupt while reading, and at scale it is the
 cheapest tell that a sequence wrote it. The only messages that skip a
 greeting are replies inside a conversation already going today.
 
+**The name in the greeting is the one the person wrote.** When a sequence
+greets in another language than the profile, the name is spelled in that
+language but stays the same name: a short form stays short (Vlad stays
+Vlad in the other alphabet, Max stays Max), never the full name an
+automatic translation fills in. Was: a
+translation step turned short forms into full names for about a hundred
+people in one list, and a founder who got one replied that the system made
+interpretations it did not need to make. Now a fixed list of short forms
+overrides the translation, and every list is checked for expanded names
+before it goes into a sequence.
+
 **A win-back to someone gone for months says who you are first.** After
 the greeting, one line: the company and what it does for them, then what
 happened between you, then the new reason to come back. Was: a letter to
