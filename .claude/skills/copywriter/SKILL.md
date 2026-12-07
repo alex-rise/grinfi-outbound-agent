@@ -195,8 +195,15 @@ whom, taken from the profile we read when we collected the list ("saw
 your studio builds sites for e-commerce brands"), every word traceable to
 that profile and checked against it by a second pass. Use the data read
 at collection time, not an old CRM card, which drifts. Where the profile
-says nothing concrete, fall back to a bare segment line with no claim in
-it ("writing to consulting firms in Spain"). Skip people at very large
+says nothing concrete, do not fall back to a segment line built from a
+classifier label ("writing to consulting firms in Spain"): the label is a
+guess, and it is wrong exactly where the profile is thin or names two
+companies. Was: a fallback line of that kind went to about a hundred
+people, and a read of their pages found co-founders labelled "software"
+whose page described a demand-generation agency. Now: open on the plain
+relation - "we've been connected here for a while, so a short note on
+what we do", or "thanks for connecting" after a fresh invite - and let
+the next sentence name the product, not "companies like yours". Skip people at very large
 companies: telling an employee what their 10,000-person employer does
 reads as filler.
 
