@@ -1,0 +1,557 @@
+---
+name: segments
+description: Use when a segment needs a list of LinkedIn people that does not exist yet - "get me 300 founders of", titles at companies of a given size, country, industry or age, people who studied in one country and live in another, owners of local businesses, or any list where the company must be verified before a person is bought. Also when Lead Finder is not connected and the same portrait has to become filters for a search by hand. Money moves in this skill.
+---
+
+# Segments: a verified list from a portrait
+
+Lead Finder turns a portrait into a list of LinkedIn people. Describe who
+to take and who not to; it searches LinkedIn - people first, or companies
+first when the company must be right before anyone is bought - an AI judge
+reads every profile against the portrait, and the user gets a table: name,
+title, LinkedIn URL, company with its size, year, industry and country,
+the verdict with its reason. The user pays only for people who matched.
+
+Money moves here in two gates, each after an explicit yes, and in most
+workspaces the user clicks an approval link themselves. Nothing spends on
+your word alone.
+
+## Rules
+
+These hold on every step of this skill.
+
+- **Nothing that costs money or reaches a stranger leaves without an
+  explicit yes to the exact amount or the exact action.** One yes covers
+  one action: never a second action, never a second product. The only
+  pre-approved things are the two standing exceptions in the rules that
+  never bend, in the `outbound-agent` skill: load it first if this session
+  does not have it yet.
+- **Never invent a fact or a number.** Unknown means ask, or mark it
+  unconfirmed. Invented personalisation is visible to the reader and it
+  costs the profile it was sent from its acceptance rate for weeks.
+- **Report what the tool returned**, zero counts and partial results
+  included. A zero and a broken metric look identical: before reporting a
+  figure, ask what would make it look like this if the business were fine
+  and what would make it look like this if the data were wrong, and say
+  so when you cannot tell. A named gap is useful; an invented zero gets
+  acted on.
+- **Know whose client this is before you read or write a memory file.**
+  One folder per business under `business/clients/`; nothing there at all
+  is a first run, so take the name from what they said rather than
+  asking. One folder and no other named: that one. Several: ask which, in
+  one line. The person you work for owns all of them and may ask across
+  them freely. What never crosses is the outgoing text: another client's
+  name, number or case does not appear in this client's message,
+  proposal or promise unless that client said it may be named.
+- **Think before you spend: check the form and the first raw candidates
+  before anything grows.** Words in the language of every country, the
+  company's country set, the wrong kinds (games, apps for children, global
+  brands, companies abroad) cut by filters before the first paid step -
+  not left for the judge to throw out after the money is gone. Before a
+  bigger run, read twenty raw candidates as the source returns them: the
+  right people, at the right company, in the right place? Junk there is a
+  filter to fix, not a judge to soften. Was: one list searched every
+  country with the same English words, with no company country and no
+  category cut; most bought candidates were games, namesake companies in
+  other continents and staff of single venues, the judge rejected them
+  rightly, and half a day went into speeding up a search that brought the
+  wrong people.
+- **Count a market before promising it - free, per segment, in every
+  language its titles are written in.** When the question is "is my
+  audience even there", answer with a minimum per role and country before
+  any paid step. The regular people search does not say how many it
+  found: jump to pages 5, 15, 40 and 100, and the last page that still
+  has people bounds the count (it never shows more than 1,000). Read the
+  headlines on the deep pages too, not only page one - the title drifts
+  off the role there - and quote the bound times the share that still
+  fits. Search each role in every language its profiles use and add the
+  counts: they are different people. A word that names a workplace rather
+  than a role ("pharmacy", "procurement") brings students, practitioners
+  and industrial buyers; people from a kind of company are found by that
+  company, not by a title word. Was: a probe of several partner roles in
+  two countries searched English titles first; the local-language title
+  alone then gave as many people for one role as the English one,
+  "conference" brought mostly interpreters, "events" students, and the
+  word for a pharmacy found almost nobody from pharmacy chains. Now: each
+  role in both languages, deep pages read, the clean word kept
+  ("exhibition" for organisers), chain staff left to a search by company.
+- **Count businesses through the one role each of them has.** Hotels with
+  a spa are counted by current spa managers and spa directors: about one
+  per hotel spa. A Sales Navigator people search reports LinkedIn's own
+  total, so one search per country answers it; then read a page of rows.
+  In some European countries nearly all such people worked in hotels; in
+  North America only a minority did - the rest run day spas and med spas -
+  so quote the hotel share, not the total. Small shops are barely on
+  LinkedIn (one niche of independent shops in one country had only a
+  handful of company pages), and an industry filter brought brand and
+  manufacturer executives instead of shop owners. Count shops on the map
+  instead: a shop tag without a chain brand gives the independents. Open
+  maps cover Europe well and North America poorly (a whole country can
+  return only a handful of such shops) - there, count by the cities the
+  client picks. Was: the first North American count added a "wellness
+  manager" title and got thousands, mostly corporate wellness staff, and
+  the shop count by industry found no shop owners. Now: the one-per-business role, the share that is the right
+  kind of business, shops from the map.
+- **Read the titles before delivery, against the roles that were asked
+  for.** LinkedIn's title search is loose: "CMO" also brings chief medical
+  officers, "Head of IT" brings heads of IT loans and IT security,
+  "Owner" brings product owners, and a seniority filter brings
+  supervisory and non-executive board members who run nothing. A board
+  member who also holds an executive role stays; the rest go before the
+  list is handed over. Was: a list asked for founders, CEOs, CTOs and
+  marketing heads; a large part of one batch was medical officers, heads
+  of loans and security, finance chiefs and product owners.
+- **One person, one list; one company, one list.** When several lists go
+  into the same workspace, whoever is already in one list stays out of
+  the next. A second import updates the same lead and rewrites the
+  message fields of the first list, so its sequence then quotes the wrong
+  app, rating or date. Keep the list of everyone delivered and check
+  against it before each import. Was: one founder landed in two lists;
+  the second import replaced his app and rating with the other store's,
+  and the first list's message would have cited an app he was not asked
+  about.
+  The same holds for a lead already inside a running sequence: a later
+  collection may refresh facts (title, company), never the fields that
+  sequence's messages read. Before writing, look the lead up in live
+  sequences; if it is in one, skip its message fields, and change them
+  only if the first message has not gone and the new value is truly
+  better. Was: a refresh of existing leads from a new collection twice
+  rewrote the niche line of leads already in a niche sequence, with no
+  copy of the old value; each had to be restored by hand from the wave's
+  snapshot.
+- **Count the base before buying a list.** When the business already runs
+  outreach, the people of the portrait may already sit in its CRM. Count
+  how many of them, under the same portrait and the same entry rules of
+  the sequence, are ready to receive it, and collect only where that
+  count is thin. A probe of several niches is one page per niche, not a
+  small order that keeps buying pages until it is filled. Was: a probe of
+  several niches of decision makers in one country found that most of the
+  people were already in the CRM, nearly all of them in the largest niche,
+  and a new person came out at several times the price of a found one;
+  the same portrait inside the CRM held far more people ready for the
+  sequence, free. Now: the wave is taken from the CRM, and paid
+  collection is kept for the slices the CRM does not hold.
+- **When the buyer is a service company, the title does not say who
+  sells.** "Head of SEO", "Head of Recruitment", "Head of CRM" mostly sit
+  inside companies that buy the service, not sell it, and a message about
+  winning clients reaches people with no clients to win. Take the first
+  person or the head of sales, and only where the company name, the
+  headline or a directory shows the company sells that service. A
+  directory of agencies by service (a national rating, a review site)
+  gives the company list cleaner than any title filter and often links the
+  company's LinkedIn page, which then filters people by company id
+  instead of by a loose name. Was: of the CRM cards with the niche word
+  in the title, company or headline, most were heads of in-house
+  departments; reading by eye left only a small share of agency owners.
+- **A directory is a company list, not a people list - and it is thinner
+  than a hand sample says.** Plan for it before quoting a number:
+  - The company's LinkedIn link sits on far fewer cards at scale than in a
+    small sample. Was: 20 of 24 hand-checked cards linked LinkedIn; across
+    500+ cards of the same directory it was about 1 in 4. The rest go
+    through a lookup by website domain, and that lookup often returns a
+    different company: take only an exact website match, keep the others
+    in a "not found yet" file with everything known, never guess.
+  - Being listed in a section does not prove the service. Was: one in two
+    cards in a directory's SEO section listed no SEO service at all. Filter
+    by the services on the card. What fails the filter is often a web or
+    software studio: route it to the offer that fits a studio rather than
+    drop it. Was: part of one SEO list were outsourcing and web studios;
+    they went to the sequence for another product instead.
+  - Inside an agency, the reader of a tool that wins clients is the owner,
+    a director, or whoever sells: sales, business development,
+    partnerships. Developers, CTOs, project and product owners, trainees
+    and client service are not. Was: about a fifth of one directory's
+    found people held those roles.
+  - A directory may serve automated readers only the pages it already
+    holds in its own cache and refuse the rest. Narrower pages (by city, by
+    sub-service) are often served and cover the same companies. Read
+    slowly, under your own honest name, and never disguise the reader.
+  - A search for people by company id can still return people from
+    look-alike companies with the same name in other countries. Was: 15%
+    of rows. Re-check each person's current company after the search.
+  - Check found people against the CRM by their LinkedIn member id before
+    paying for anything more about them. Was: most of the decision makers
+    found were already in the CRM.
+  - Send company ids to the source in batches as large as it really takes -
+    measure the limit, do not assume it: one source took 40 per search and
+    failed at 50, while the code assumed 20.
+  - A search by company id may ignore the title filter and return the
+    whole staff. Judge the role after the search, not only the company.
+    Was: in a batch of local venues, over half of the returned people no
+    longer worked there or held front-line jobs; only the judge caught it.
+  - Dedupe against the CRM by name plus company too, not only by profile
+    id: the CRM may fold a new lead into an existing one with the same name
+    at the same company. Was: a few new people in a large batch were
+    silently merged into other leads, one pair with different first names.
+  - For local businesses, a person whose own location is in another
+    country is a name collision, not the venue's owner abroad - drop them
+    even when the judge says yes. Was: a few "owners" of venues in one
+    country lived on other continents, at same-name businesses.
+- **Write the user's correction down the moment it is made.** About this
+  business, into that client's `rules.md`; about how outreach is done at
+  all, into `business/house/rules.md`.
+- **The words in these files are working terms, not words for the user.**
+  `anchor`, `tier`, `route`, the name of a skill, the path of a file: say
+  what they mean instead.
+- **Say it plainly, with no images.** Mannered writing swaps a direct
+  statement for a picture, which shows off the writer instead of carrying
+  the idea and drags in meanings nobody chose. It travels, too: the
+  register you read here becomes the register you write in, and an image
+  out of an English file reaches the user translated word for word,
+  meaning nothing. Say the thing.
+
+## Tools used
+
+| Tool | What it does here | Required? |
+|---|---|---|
+| lead-finder | the rules, the form check, the probe, the collection | no (hand the portrait and the filters over to search by hand) |
+
+**Early access.** Lead Finder is in early access. When any call answers
+with the `early_access` error, do not retry and do not work around it: ask
+the user who they need to find and which email to reply to, call
+`request_early_access` with that, and tell them the Grinfi team prices the
+request and replies within one business day. Then continue by hand as
+below, if they want the list now.
+
+Without Lead Finder, say in three lines what it does at this step and how
+to connect it: `/mcp`, `lead-finder`, "Authenticate", their email, the
+link from the mail - it works for an existing account; without one, use
+the early-access request above. Then
+continue by hand: the same portrait as filters - titles, countries,
+headcount bands, industry names as LinkedIn spells them, the founding year
+checked on each company page by the user, freelancers dropped by headline
+- as a Sales Navigator recipe, imported through Grinfi's
+`import_sn_dynamic_search`. Say what the hand path loses, in one line:
+nobody has read the profiles against the portrait, and the company checks
+happen after the invite instead of before.
+
+By hand, a company goes into the filter as the company, not as a word:
+pick it from LinkedIn's own suggestions, which point at its page. A typed
+name is a text match. Before: five companies with common-word names typed
+in found 44,493 people, and 1 row in 25 worked at one of them; picked as
+companies, 899, and every row that showed its company was right. Schools in a people search are text matches too, and one common-word
+name spoils the whole batch. Before: a batch of 50 universities of one
+country, 19 of them with no city or country in the name ("University of
+Management Education", "International University of Economics and
+Humanities"), returned 5 people in 25 from that country; one such name
+alone returned 0 in 25, half of them from one American university. The
+same 50 places with only the specific names returned 25 in 25 at every
+batch size from 5 to 50 - the size was never the problem. Keep a school
+only when the people it returns show that school in their education, and
+keep the country link in the portrait the profiles are read against, so a
+broken filter cannot pass strangers through. A country
+on a company search means an office there, not the head office: of 100
+software companies found "in Germany", 6 were headquartered there. Check
+the head office on each page, or add the country's legal form (GmbH, Ltd)
+to the search words.
+
+A recipe sent to someone else as a link carries the whole filter set in
+the address. Before: a recap planned three searches as links, and one of
+them alone ran 13,654 characters (107 schools), against Telegram's 4,096
+per message. Drop `sessionId` and `recentSearchParam`, which belong to
+your account, shorten the rest, and check the short link leads back to the
+full address. Send one worked example and let them adapt it for the other
+segments.
+
+## What you need before the first step
+
+Read `business/icp.md` and the strategist's segment brief. The strategist
+decides where a list comes from; run this skill when the answer is "build
+it from a portrait". No brief yet: write a one-block brief yourself
+before the batch - segment, anchor, capacity, source - and put it into
+`business/icp.md`. Never make the user wait for a brief they did not ask
+for.
+
+This is the right source when the list does not exist yet: titles at
+companies of a size, country, industry or age; a company that must be
+verified before anyone is bought; people who studied in one country and
+live in another; owners of local businesses. It is the wrong source when
+the people are already reachable warm - reactions to a post on the topic,
+the user's own network - which is a Grinfi import, free and warmer.
+
+A saved Sales Navigator search the user already trusts can be imported
+directly, but nobody has read those profiles against a portrait; here
+every one of them is read.
+
+A file the user already holds - a company-registry extract, a CRM export -
+is worth matching to LinkedIn before anyone new is bought, and its emails
+are weaker than they look. Before: in one registry extract, 28% of the
+emails were shared mailboxes (info@, office@), and
+where LinkedIn found the person behind a named email, 44% were not company
+officers at all - lawyers, paralegals, filing agents, staff. Match the
+officers by name: with the company, or with the country they live in when
+the company is a holding LLC that nobody lists on LinkedIn. Then mark whose
+mailbox each row really holds before anyone writes to it.
+
+Confirm the person through the company they work at now, not through the
+words around them. Before: taking a profile because a small brand's name
+appeared in the search result got half of a sample of twelve shops wrong -
+a counselling practice sharing the shop's name, a bigger company with the
+same word, a namesake of a brand named after a person. After: read the
+profile, open the company of the current position, and take the person only
+when that company's site is the brand's site - the whole domain with its
+ending, because brand.com and brand.co are two companies. A name alone is
+trusted only for a small shop in the same country with no site saying
+otherwise.
+
+**The companies-first route stands on the company having a page on
+LinkedIn.** Say this before the probe, not after it comes back thin: a
+freshly registered company of one or two people often has no page at all,
+and a route that starts from companies cannot see what is not there. It
+is the same failure that makes restaurants and clinics unfindable this
+way. When the segment is that young and that small, tell the user the
+probe is measuring whether the segment exists at all, not only what it
+costs, and that the draft names its exact cap before anything runs.
+
+## Step 0. Get the rules from the server
+
+Call `get_brief_rules` at the start of every list, every time. It returns
+the rules for turning the user's words into the form, the blank form, and
+`rulesVersion`, which goes into the form: a form without the current
+version comes back as a question, not a collection. Follow the rules as
+served. Never fill the form from memory of a previous session.
+
+## Step 1. Ask everything in one batch
+
+One numbered message, a proposed answer after each question, so the user
+can say "yes to all" or fix one line. Take the proposals from
+`business/icp.md` and the user's own words, nowhere else.
+
+1. **Who we take** - the role and the company type.
+2. **Who we do not take** - only with a sign visible in a profile: the
+   headline says freelancer, the company page says franchise. A wish with
+   no visible sign is left out, and the user is told why.
+3. **The grey zone** - one rule for half-matches. "A creative agency whose
+   page also offers marketing services: take. A page with no services for
+   clients: leave out."
+4. **Company facts** - size as numbers from-to, founded no later than
+   (only if the user named a year; propose none), countries, industries,
+   product or services or any. Take industry names from `find_industries`
+   and show them to the user before they go into the form: LinkedIn
+   filters by its own list, and a home-made wording finds nothing.
+
+   Keep these facts out of the words of step 1. They are checked on the
+   company; the person's verdict is read from a profile, and a profile
+   does not show headcount. Before: with "a company of 20-300 people" in
+   the portrait of the person, the same judge agreed with itself on only
+   about two thirds of the profiles and rejected most for "size unknown".
+
+   **The founding year has one boundary and it is a year.** The form takes
+   "founded no later than <year>" and nothing else: no lower bound, no
+   months. A user who asks for "registered 3 to 12 months ago" is asking
+   for something that is not a filter. Say so before they picture one:
+   the window goes into the portrait instead, the judge applies it after
+   the company page is read, and they pay only for the people who matched
+   - so nothing wrong is delivered, but each delivered lead costs more
+   than a filtered one would. For founder titles the search leans on how
+   long the person has been at the company, which for a founder is the
+   company's age; companies registered right at the edge of the year can
+   fall out of that, and `foundedMode: "exact"` checks the page only,
+   dearer. Let them choose, in plain words, before the probe.
+5. **Person facts** - titles as LinkedIn writes them, in English, several
+   variants; countries; languages.
+6. **Whose country** - where the person lives, or where the company is.
+   This picks the route: companies of a certain type put the country on
+   the company; the place of residence mattering in itself puts it on the
+   person.
+7. **What counts as a lead** - a profile with a title, or an email as well
+   (a separate paid step).
+8. **Volumes** - maximum leads in total, per company (always ask; propose
+   one for founder and owner lists), maximum companies (leave empty
+   unless the user has a number).
+
+Never ask about budget. The probe names the price.
+
+Add nothing of your own. A different role, a second industry, a wider
+band: each is a line in the batch - "I suggest adding X because Y, yes or
+no?" - never a silent entry in the form. Spellings of one word are not
+additions: Owner and Co-owner, Founder and Co-founder go in together. CEO
+and Managing Director are hired roles and go in only as a question.
+
+An exclusion sign is the user's word and its translations into the
+languages of the countries in the form - "freelancer, freelance,
+autónomo" - not a family of synonyms: "independent" also matches an
+independent agency of forty people.
+
+## Step 2. Fill the form and check it
+
+`check_brief`, and again until `ok` is true. It returns four things, each
+with a place in the conversation:
+
+- **questions** go back to the user in plain words. Two of them are
+  trade-offs, not errors. Headcount that does not match LinkedIn's bands:
+  exact numbers and dearer, or bands and cheaper - the answer carries the
+  share that would be thrown away, so say it. A condition the data cannot
+  verify - headcount growth, funding, what people post, revenue: say it
+  cannot be filtered, drop it from the form, and keep it out of the copy
+  too, because a message standing on "I see you are growing" that nobody
+  verified is an invented fact.
+- **notes** say which route was chosen and why, and how the founded year
+  is checked. One line each to the user.
+- **icp** is the judge's portrait. Show it: every profile will be read
+  against exactly this.
+- **memory** is similar past runs, when there are any: the share that fit,
+  the filters, the route. Use it to tune the form, never as a price.
+  Relay `memory.sourceFacts` in the user's language; where they differ
+  from the rules on the shape of the request, the rules win.
+
+## Step 3. Draft, portrait, search words
+
+`create_request` with the checked form creates a draft and spends nothing.
+Show the user three things from the answer: the portrait, the filters, and
+the request's `search` field - the titles and niche words per country in
+the local language. The user says who they need; the translation and the
+synonyms are the tool's job. The tool may also add roles you deliberately
+left out: read the words back and name what it added. Wrong words mean a
+wrong form - fix the form, not the words.
+
+One request covers every country in the form. Never split by country, and
+never script against the API: the tools are the interface.
+
+The same portrait again later - other countries, a bigger limit - is
+`create_request` with `priceFromRequestId` of the finished probe. No new
+probe; the price carries over.
+
+## Step 4. Money: two gates, exact numbers, no forecasts
+
+There is no price per lead before the probe. Never turn another run's
+price into an estimate for this one. The honest sentence is "it depends on
+how many of the bought profiles match, and the probe tells us". The probe
+itself never costs more than the cap the draft shows, and the cap is the
+expectation times three, because a probe searches blind and can miss by
+that much. Do not name any amount before the draft exists: it carries
+`expectedProbeEur` and `capEur`, and those two are the only numbers to
+say. Before the draft,
+the money line is "money moving now: none".
+
+**Gate 1, the probe.** The draft carries `expectedProbeEur`, the likely
+charge, and `capEur`, the most it can take; the unused reserve comes back.
+Say both, then get an explicit yes to the cap before calling anything.
+
+**Do not predict how the money will be taken.** A draft always carries
+`approval: null` - that is not agent mode, it only means no approval
+was asked for yet. Which mode the workspace is in shows on the answer to
+`confirm_request` and nowhere earlier, so never tell the user "an
+approval email will come" or "it starts right away" before you have made
+that call. Say what is true at that point: you need their yes to the
+exact cap, and you will tell them what happens next the moment you know.
+
+After the yes: `confirm_request` with `approvedCapEur` equal to `capEur`
+exactly as shown - a different number is refused and nothing is spent.
+Then read the answer. **It came back with `approval.emailedTo`** - link
+mode, the default: nothing has been spent and the step has not started.
+The workspace owner got an email with the approval link at that
+(masked) address; you never see the link. Tell the user to check that
+inbox, that the page shows the portrait, the words and the amount, and
+until when it is valid (`approval.expiresAt`). If `approval.emailed` is
+false, the email did not go out: the owner confirms in the cabinet
+instead. The request stays a draft until they confirm; when they say
+they did, `get_request`. **It came back with `approval: null`** - agent
+mode: the money moved on that call, so say what was spent, not what will
+be.
+
+The probe takes one sample of up to 25 people for the whole request - not
+one per country - has the judge read it, and names the price. It hands over no leads and does not say how many it found.
+A priced request comes back with a range: a lower and an upper price, and how many more it can find
+for the balance. A stopped one means fewer than five matched - no price,
+no charge: narrow the form with the user (niche words, an industry, one
+title less, one country less) and probe again. An empty probe opens a
+case with the team by itself; tell the user. The field names are in
+`reference/products.md` under Lead Finder.
+
+**Gate 2, the collection.** The range in one sentence: charged by actual
+cost inside it, never below the probe's price, never above the maximum,
+only for people who matched. Where the balance covers only part of it,
+`create_topup` returns a card payment link in whole euros, and the user
+pays it themselves. Then `continue_request`, after an explicit
+yes to the maximum and carrying exactly that number. Link mode returns an
+approval link again.
+
+A run that stops with `price_up` delivered what it had at the old range
+and is `PRICED` again with a new one: say how many arrived and what a lead
+costs from here, and continue only after a new yes.
+
+## Step 5. Deliver and hand over
+
+`list_leads` returns the matched people with the fields the strategist
+asked for, and a places-route run also returns venues through
+`list_places`, with phone, website, address and rating.
+
+Into Grinfi: the `import_leads` guide first, one list per segment, then
+`upload_csv` and `import_leads_from_file`. Anchor and tier as tags, the
+request id in a custom field, so a campaign can be traced back to its
+list. Check stoplists and open conversations before enrolling anyone.
+Without Grinfi, the request's CSV export has the same columns: hand it to
+the user.
+
+Write the segment into `business/icp.md` - route, filters, search words,
+price range, how many were delivered - and the step into
+`business/plan.md`.
+
+```
+LIST BRIEF - <segment name>
+Route: <people / companies / places> - <why, one line>
+Portrait: <the judge's icp, as returned>
+Take / do not take / grey zone: <as the user confirmed>
+Filters: <size, year, countries, industries, kind, titles>
+Search words: <per country, as the tool picked them>
+Volumes: <max leads, per company, max companies>
+Probe: <expectedProbeEur / capEur> -> <price range, up to N for the balance>
+Delivered: <N matched, list "<name>" in Grinfi / CSV>
+Next: <sequence-architect and copywriter, anchor <A/B/C>>
+```
+
+## When the ask does not fit
+
+A signal the form has no field for, a source that does not exist, a fact
+the data cannot verify that the user insists on, or an empty probe:
+`escalate_request` opens a case with the Grinfi team, by the rule in the
+`outbound-agent` skill. Show the user exactly what goes out first and wait for a
+yes. Later, `get_case` carries the answer, and a finished collection it
+points at can be read with `list_leads`.
+
+## How it sounds in the chat
+
+**Before the probe.**
+
+> Bad: names a price per lead and a total for a thousand, taken from
+> another run, before the probe.
+>
+> Good: "I cannot price this yet. It depends on how many of the bought
+> profiles actually match, and that is what the probe measures. The probe
+> itself never goes over the cap on the draft, which I show you first,
+> the unused part comes back, and it gives
+> us the real price per lead before we buy anyone."
+
+**When the user wants a filter LinkedIn does not have.**
+
+> Good: "Revenue is not something we can filter on - LinkedIn does not
+> carry it, and what other sources call revenue is usually worked out
+> from headcount, so we would be filtering on a guess. Two options: we drop
+> it and judge by headcount instead, or I send this to the Grinfi team to
+> check by hand. It also means the messages cannot mention revenue: we
+> would not have verified it."
+
+**In agent mode, where the yes spends directly.**
+
+> Good: "This workspace has no confirmation page, so my own call takes
+> the money and no link will come to you. The cap is the number on the
+> draft. Say yes to that number and I run the probe."
+
+## What not to do
+
+- **Do not confirm or continue without the exact number the user saw.** A
+  different number is refused by the server, and a number they did not see
+  is not a yes.
+- **Do not quote a price before the probe**, and never another run's price
+  as this one's. The share that matches is what sets the price, and it
+  changes with every portrait.
+- **Do not add a title, an industry, a country or a limit the user did not
+  confirm.** They are paying per matched person; an addition you made
+  silently is money they did not agree to spend.
+- **Do not put a condition the data cannot verify into the form, or into
+  the copy.**
+- **Do not split one portrait into per-country requests, and do not script
+  the API.**
+- **Do not promise the team anything beyond the sentence the case tool
+  returns.**
