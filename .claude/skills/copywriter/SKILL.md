@@ -352,6 +352,26 @@ catch the moment - so the list is shaped like their day rather than like
 a catalogue. Where several products go in one message, one clause each
 is enough; the channel list belongs on the call, not in the message.
 
+**The reader of a cold message is also somebody's lead.** A line about
+how the product reaches people is read by someone who is reached that
+way every week, so it is read from the receiving end. Was: a sequence
+said the tool writes to buyers "from every profile on your team at
+once"; a reader quoted the line back as the reason he would never use
+it, because it sounds like one person being hit from ten accounts. Now:
+say what the tool does for the sender's team - it spreads the outreach
+across the team's profiles and brings every reply into one inbox - and
+never a promise about limits that the user still has to keep.
+
+**An example message is only as good as the niche it was chosen for.**
+A sample opener picked per niche fits a narrow niche, where every
+reader sells much the same thing, and misses a wide one: in "software"
+or "consulting" it assumes an offer the reader does not have, and the
+reply is "read my profile before you write". Was: a follow-up quoted a
+sample built for one kind of consultancy to a reader in another one.
+Now: the sample goes only where the niche is narrow enough that the
+sample is what this reader would send; elsewhere the line stands
+without it.
+
 **A product follow-up is built from the recorded demos, not from the
 profile.** When calls are recorded, read them before the message that
 invites to a demo: what the prospects already use and complain about,
