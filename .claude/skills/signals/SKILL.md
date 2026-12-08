@@ -220,6 +220,20 @@ next message, plainly.
   artist "collecting a client base". Anchor the phrase to the B2B noun
   (base of decision makers, of companies) and put the B2C words among the
   stop words.
+- **The name of the thing being measured is the supplier's word, not the
+  buyer's.** Was: an analytics product about live streamers searched for
+  "streamers", "streaming", "twitch" in the streamers' own subreddits. In a
+  week the judge threw out all but one of a few hundred posts, every one
+  paid for: streamers talking about their streams, music fans, platform
+  news. Partial matching made it worse on LinkedIn: "streamer" is trimmed
+  to "stream", which also sits in "streamline" and "revenue stream". Now:
+  search with the words of whoever pays the suppliers ("streamer campaign",
+  "partnership with esports", "find streamers", the job title of the person
+  who runs those campaigns), in the rooms where that payer asks (marketing
+  and game-studio subreddits, not the suppliers'), with exact phrase mode on
+  LinkedIn. A brand that just announced a sponsorship deal is a company
+  signal: the post author is usually a news page, so the lead is found
+  behind it, at the brand.
 - **A stop word matches inside other words.** A three-letter stop word vetoes
   every post that contains it anywhere: a Ukrainian three-letter word for
   "lashes" also sits inside "own" and "war", a four-letter "tattoo" inside
