@@ -209,7 +209,16 @@ next message, plainly.
   CRM other than <tool>". Now: words of choosing and comparing, typed as
   people type them (the tool spelled in Cyrillic too), in the chats where
   owners of small shops and agencies talk, and say the expected volume
-  plainly - a few a week, not a stream.
+  plainly - a few a week, not a stream. When the buyer is the owner of a
+  mid-size company (process mapping, systematisation, automation sold as a
+  project), it is lower still: a month of a national catalogue in the local
+  language gave one real ask, from a solo practitioner, and none from the
+  owners the business wanted. Was: a client set up the campaign alone,
+  watched sellers and vacancies fill the feed for weeks and asked why. Now:
+  measure the exact questions over 30 days before the campaign, and when
+  they come to one or two a month, say up front that this is an outreach
+  niche - watching chats can only add a stray ask, from all public chats
+  (dearer) or from the client's own closed business chats (cheaper).
 - **A keyword hit puts a request on screen even when the judge says the
   topic is not yours.** The product treats "your word plus somebody wanting
   something" as "not sure, decide yourself". One loose phrase therefore
