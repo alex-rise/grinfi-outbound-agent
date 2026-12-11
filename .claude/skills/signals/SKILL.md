@@ -219,6 +219,20 @@ next message, plainly.
   they come to one or two a month, say up front that this is an outreach
   niche - watching chats can only add a stray ask, from all public chats
   (dearer) or from the client's own closed business chats (cheaper).
+- **Users of a competitor's tool are found where the tool shows itself,
+  not through LinkedIn filters.** Was: for a seller of hiring software, the
+  competitors' customers were looked for through the apply links of LinkedIn
+  vacancies and the technology filter. A month of every vacancy in two
+  countries gave almost nothing, and the filter did not know the tools at
+  all. Now: first the tool's own public footprint - job boards and widget
+  pages on its domain, found with a site: search; then people who name the
+  tool in their current job (a past job is noise); then each company checked
+  against the geography from its vacancies and offices. The apply-link check
+  works for the big international applicant trackers, not for regional ones
+  whose customers post vacancies elsewhere. Say up front that a regional
+  tool in a foreign market gives tens of companies, not hundreds, and offer
+  the next step (other countries, other industries on the same tool) in the
+  same message as the file.
 - **A keyword hit puts a request on screen even when the judge says the
   topic is not yours.** The product treats "your word plus somebody wanting
   something" as "not sure, decide yourself". One loose phrase therefore
