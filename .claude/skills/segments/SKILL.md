@@ -862,7 +862,7 @@ branch often states the client's vague wording better than any list of words.
 Niche words in a company search are the most expensive mistake of all, because
 every company the words drag in is paid for before anyone checks it. Measured
 on one niche (online gambling in two countries): a company search by niche
-words cost about nine times more per clean decision maker than a people search
+words cost many times more per clean decision maker than a people search
 with the niche's industry id plus an AI check. The words pulled in auditors,
 hotels and a professional institute, and the company card was paid on each of
 them. If the niche has an industry id, use the industry id. If it has none
