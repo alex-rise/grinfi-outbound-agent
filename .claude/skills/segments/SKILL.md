@@ -871,3 +871,13 @@ licensed firms - a national or EU register of crypto-asset service providers,
 a gaming licence list - then drop the firms that hold the licence only as a
 side line (brokers, banks), then look for the people. Never words. Get the
 route approved before the first paid call, not after the bill.
+
+People who left a country - a diaspora, "expats from X living anywhere" - are
+found by where they studied, not where they live: the school filter plus an
+exclusion of the home country. A school dictionary is often missing whole
+countries, and a list of named universities misses most people. Where the
+source matches schools by part of the name, a few dozen city and university
+words of the home countries (the capital, the big cities, the best-known
+universities) reach far more people than any list of full names. Then cut on
+the free fields before any paid check: the home country written in its own
+language slips past the location exclusion.
