@@ -858,3 +858,16 @@ the other filters. Measured: the word "accounting" with the country set to the
 United Kingdom returned a company in Kabul. Look the industry up in the
 taxonomy, take the id, and read the hierarchy while you are there - a parent
 branch often states the client's vague wording better than any list of words.
+
+Niche words in a company search are the most expensive mistake of all, because
+every company the words drag in is paid for before anyone checks it. Measured
+on one niche (online gambling in two countries): a company search by niche
+words cost about nine times more per clean decision maker than a people search
+with the niche's industry id plus an AI check. The words pulled in auditors,
+hotels and a professional institute, and the company card was paid on each of
+them. If the niche has an industry id, use the industry id. If it has none
+(crypto, for example), build the company list from a public register of
+licensed firms - a national or EU register of crypto-asset service providers,
+a gaming licence list - then drop the firms that hold the licence only as a
+side line (brokers, banks), then look for the people. Never words. Get the
+route approved before the first paid call, not after the bill.
