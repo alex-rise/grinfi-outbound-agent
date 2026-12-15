@@ -16,6 +16,43 @@ Money moves here in two gates, each after an explicit yes, and in most
 workspaces the user clicks an approval link themselves. Nothing spends on
 your word alone.
 
+## Six gates of a collection - read before the first search
+
+Added 2026-11-18. Each gate guards against a failure seen in real hand
+collections.
+
+1. **First, what the client sells and who buys it.** Ask the client
+   when the brief does not say. The signal comes after that, and a
+   vacancy is rarely the signal. Do not guess the client's offer from
+   their profile.
+2. **The product's plan before any hand step.** The plan gives the
+   price, the volume and what cannot be checked, and the user says yes
+   to that number. Do by hand only the steps the product cannot do, and
+   write each one down as a product gap.
+3. **Use the company's page or id, never its name.** A search by
+   company name pulls namesakes from other countries.
+4. **The cost is everything spent.** That means the providers, the
+   misses, the discarded rows and the model that did the work by hand.
+   Count the model's tokens from the session's own log, not from a
+   guess - a guess is usually several times too low. The client's price
+   is the house's margin over that total, divided by the rows delivered.
+   When that price is absurd, the route was wrong: it goes into the
+   product, not onto the bill.
+5. **A probe first, then the volume.** Collect 20-30 rows, measure the
+   hit rate and the cost, then show the user one line before scaling up.
+   If the probe makes a lead dearer than the plan's price by half or more,
+   stop there. Do not grind through hundreds of rows to reach the number.
+   Show the hit rate and the real price per lead, and change the route or
+   the brief with the user.
+6. **The report to the user is four lines:**
+   - how many people;
+   - what it cost us, in money;
+   - what the client pays;
+   - one question.
+
+   Internal counters, holds, reserves and provider names stay out of
+   it.
+
 ## Rules
 
 These hold on every step of this skill.
@@ -23,9 +60,8 @@ These hold on every step of this skill.
 - **Nothing that costs money or reaches a stranger leaves without an
   explicit yes to the exact amount or the exact action.** One yes covers
   one action: never a second action, never a second product. The only
-  pre-approved things are the two standing exceptions in the rules that
-  never bend, in the `outbound-agent` skill: load it first if this session
-  does not have it yet.
+  pre-approved things are the two standing exceptions named in
+  `CLAUDE.md`.
 - **Never invent a fact or a number.** Unknown means ask, or mark it
   unconfirmed. Invented personalisation is visible to the reader and it
   costs the profile it was sent from its acceptance rate for weeks.
@@ -68,30 +104,44 @@ These hold on every step of this skill.
   counts: they are different people. A word that names a workplace rather
   than a role ("pharmacy", "procurement") brings students, practitioners
   and industrial buyers; people from a kind of company are found by that
-  company, not by a title word. Was: a probe of several partner roles in
-  two countries searched English titles first; the local-language title
-  alone then gave as many people for one role as the English one,
-  "conference" brought mostly interpreters, "events" students, and the
-  word for a pharmacy found almost nobody from pharmacy chains. Now: each
-  role in both languages, deep pages read, the clean word kept
-  ("exhibition" for organisers), chain staff left to a search by company.
+  company, not by a title word. Was: a probe of five partner roles in two
+  countries searched English titles first; the local-language
+  title alone then gave as many logistics people in one country as the
+  English one, "conference" brought mostly interpreters, "events"
+  students, and the word for a pharmacy found almost nobody from pharmacy
+  chains. Now: each role in both languages, deep pages read, the clean
+  word kept ("exhibition" for organisers), chain staff left to a search by
+  company.
 - **Count businesses through the one role each of them has.** Hotels with
   a spa are counted by current spa managers and spa directors: about one
   per hotel spa. A Sales Navigator people search reports LinkedIn's own
   total, so one search per country answers it; then read a page of rows.
-  In some European countries nearly all such people worked in hotels; in
-  North America only a minority did - the rest run day spas and med spas -
-  so quote the hotel share, not the total. Small shops are barely on
-  LinkedIn (one niche of independent shops in one country had only a
-  handful of company pages), and an industry filter brought brand and
-  manufacturer executives instead of shop owners. Count shops on the map
-  instead: a shop tag without a chain brand gives the independents. Open
-  maps cover Europe well and North America poorly (a whole country can
-  return only a handful of such shops) - there, count by the cities the
-  client picks. Was: the first North American count added a "wellness
-  manager" title and got thousands, mostly corporate wellness staff, and
-  the shop count by industry found no shop owners. Now: the one-per-business role, the share that is the right
+  In some European countries almost all such people worked in hotels; in
+  North America only a minority - the rest run day spas and
+  med spas - so quote the hotel share, not the total. Small shops are
+  barely on LinkedIn (one country's independent shops of a niche: a
+  handful of company pages), and an industry filter brought brand and manufacturer
+  executives instead of shop owners. Count shops on the map instead: a
+  shop tag without a chain brand gives the independents. Open maps cover
+  Europe well and North America poorly (a whole country gave only a
+  handful of independent shops) - there, count by the cities the client picks. Was: the
+  first North American count added a "wellness manager" title and got thousands, mostly
+  corporate wellness staff, and the shop count by industry found no shop
+  owners. Now: the one-per-business role, the share that is the right
   kind of business, shops from the map.
+- **An industry filter alone is not a segment: add the role word and the
+  function.** In a people search the industry is read loosely, so a
+  wholesale-and-pharma search of directors and owners in one
+  country returned thousands of people, and on its first page only a
+  small share ran a distribution business - the rest were banks, IT,
+  oil and car dealers. The same search with the role words in both
+  languages ("distribution", "distributor" and their local forms) and the
+  function filter (sales, business development, entrepreneurship,
+  purchasing) gave about half fits on the first page and fewer on the
+  second. Chain staff come from a search by company name with the
+  function filter on; without it the same chain names bring IT and HR.
+  Was: the market quoted from the raw industry total. Now: the total of
+  the narrowed search, and the fit share read from its first two pages.
 - **Read the titles before delivery, against the roles that were asked
   for.** LinkedIn's title search is loose: "CMO" also brings chief medical
   officers, "Head of IT" brings heads of IT loans and IT security,
@@ -99,8 +149,22 @@ These hold on every step of this skill.
   supervisory and non-executive board members who run nothing. A board
   member who also holds an executive role stays; the rest go before the
   list is handed over. Was: a list asked for founders, CEOs, CTOs and
-  marketing heads; a large part of one batch was medical officers, heads
+  marketing heads; over a third of one batch was medical officers, heads
   of loans and security, finance chiefs and product owners.
+- **A sector in the day job is not proof of what the person does with
+  their money.** When the message says what the reader backs, buys or
+  invests in, the list needs evidence of that activity: a named deal, a
+  portfolio, a position at a company in the sector, their own words about
+  what they invest in. Working in the sector proves nothing, and a bare
+  "Angel Investor" line with no company proves only the word. Where the
+  profile is silent, search the open web by name (deal databases, angel
+  directories, press) before dropping the person; check the career
+  matches, because namesakes are common. Was: a list of angels for a
+  message that named their sector had a sizeable share whose only link to the
+  sector was their employer - an engineering manager at a cloud company,
+  an advisor at an audit firm - and the reviewer saw it at once from the
+  company column. A web search confirmed only a few of those;
+  the rest were moved to a separate list before any sequence started.
 - **One person, one list; one company, one list.** When several lists go
   into the same workspace, whoever is already in one list stays out of
   the next. A second import updates the same lead and rewrites the
@@ -124,11 +188,11 @@ These hold on every step of this skill.
   how many of them, under the same portrait and the same entry rules of
   the sequence, are ready to receive it, and collect only where that
   count is thin. A probe of several niches is one page per niche, not a
-  small order that keeps buying pages until it is filled. Was: a probe of
-  several niches of decision makers in one country found that most of the
-  people were already in the CRM, nearly all of them in the largest niche,
-  and a new person came out at several times the price of a found one;
-  the same portrait inside the CRM held far more people ready for the
+  small order that keeps buying pages until it is filled. Was: a ten-niche
+  probe of decision makers in one country found most of its people
+  already in the CRM (almost all in the largest niche), and a new person
+  came out at several times the price of a found one; the same
+  portrait inside the CRM held thousands of people ready for the
   sequence, free. Now: the wave is taken from the CRM, and paid
   collection is kept for the slices the CRM does not hold.
 - **When the buyer is a service company, the title does not say who
@@ -140,35 +204,58 @@ These hold on every step of this skill.
   directory of agencies by service (a national rating, a review site)
   gives the company list cleaner than any title filter and often links the
   company's LinkedIn page, which then filters people by company id
-  instead of by a loose name. Was: of the CRM cards with the niche word
-  in the title, company or headline, most were heads of in-house
-  departments; reading by eye left only a small share of agency owners.
+  instead of by a loose name. Was: of thousands of CRM cards with the niche
+  word in the title, company or headline, most were heads of
+  in-house departments; reading by eye left only a small share of
+  agency owners.
 - **A directory is a company list, not a people list - and it is thinner
   than a hand sample says.** Plan for it before quoting a number:
   - The company's LinkedIn link sits on far fewer cards at scale than in a
-    small sample. Was: 20 of 24 hand-checked cards linked LinkedIn; across
-    500+ cards of the same directory it was about 1 in 4. The rest go
+    small sample. Was: most hand-checked cards linked LinkedIn; across
+    hundreds of cards of the same directory only a minority did. The rest go
     through a lookup by website domain, and that lookup often returns a
     different company: take only an exact website match, keep the others
     in a "not found yet" file with everything known, never guess.
-  - Being listed in a section does not prove the service. Was: one in two
+  - Being listed in a section does not prove the service. Was: many
     cards in a directory's SEO section listed no SEO service at all. Filter
     by the services on the card. What fails the filter is often a web or
     software studio: route it to the offer that fits a studio rather than
-    drop it. Was: part of one SEO list were outsourcing and web studios;
-    they went to the sequence for another product instead.
+    drop it. Was: a part of one SEO list were outsourcing and web
+    studios; they went to the outreach-tool sequence instead of the
+    signals one.
   - Inside an agency, the reader of a tool that wins clients is the owner,
     a director, or whoever sells: sales, business development,
     partnerships. Developers, CTOs, project and product owners, trainees
-    and client service are not. Was: about a fifth of one directory's
+    and client service are not. Was: a noticeable share of one directory's
     found people held those roles.
+  - When what is sold is a tool for outreach or sales, the people who run
+    outreach are buyers too, not only the owner: business development
+    managers, partnership managers, sales managers and team leads, heads
+    of marketing and growth, at any company size, three or four per
+    company. Was: a role judge that kept founders and heads only dropped
+    the business development managers of software service firms (the
+    people who buy and use the tool there, one seat per sales unit) and
+    a head of sales at any firm under fifty people; the owner read the
+    drops and sent the whole list back to be judged again.
+  - A portrait written for people reads differently to a judge: name the
+    borderline roles and industries that ARE a fit, in so many words. Was:
+    a client's agreed portrait, pasted as it was, made the judge drop heads
+    of engineering as "engineers" and banks as "finance" - its exclusion
+    words reached further than the client meant - and the fits fell by
+    about a third. The same portrait with two plain lines
+    (a head of engineering runs the team that builds the product; banks and
+    fintechs are buyers) kept more than the first run. A read of a small sample of its verdicts looked at
+    the roles and called the list almost clean; reading every
+    row against the client's stop list and the company's own facts kept
+    only about a third of it. A sample read checks what the list is filtered on - the owner, the
+    country, the app - not only the titles.
   - A directory may serve automated readers only the pages it already
     holds in its own cache and refuse the rest. Narrower pages (by city, by
     sub-service) are often served and cover the same companies. Read
     slowly, under your own honest name, and never disguise the reader.
   - A search for people by company id can still return people from
-    look-alike companies with the same name in other countries. Was: 15%
-    of rows. Re-check each person's current company after the search.
+    look-alike companies with the same name in other countries. Was: a
+    noticeable share of rows. Re-check each person's current company after the search.
   - Check found people against the CRM by their LinkedIn member id before
     paying for anything more about them. Was: most of the decision makers
     found were already in the CRM.
@@ -181,12 +268,52 @@ These hold on every step of this skill.
     longer worked there or held front-line jobs; only the judge caught it.
   - Dedupe against the CRM by name plus company too, not only by profile
     id: the CRM may fold a new lead into an existing one with the same name
-    at the same company. Was: a few new people in a large batch were
-    silently merged into other leads, one pair with different first names.
+    at the same company. Was: a few of a large batch of new people were silently
+    merged into other leads, one pair with different first names.
   - For local businesses, a person whose own location is in another
     country is a name collision, not the venue's owner abroad - drop them
-    even when the judge says yes. Was: a few "owners" of venues in one
-    country lived on other continents, at same-name businesses.
+    even when the judge says yes. Was: a handful of "owners" of
+    local venues in one region lived in other countries at same-name
+    businesses.
+- **A popularity floor is not a check that the business is real.** When
+  the list is built on a signal about a product - an app, a site, a store
+  page - and a separate check of the business follows (its site answers,
+  its company page, its headcount, its country), a minimum of ratings or
+  installs only cuts the list, and it cuts the smaller real businesses
+  first, whose product has few users in any one country. Keep a floor only
+  where nothing else checks the business, and measure what it removes
+  before keeping it. Was: a store sweep kept only apps with 200+ ratings in
+  a country as the sign of real users, while the business check behind it
+  already removed solo developers and foreign sellers. With the floor
+  dropped, one country alone gave more than all the countries together had
+  given with it, and the business check still cleared the noise.
+- **Who owns the company is its own question.** When the portrait leaves
+  out subsidiaries of foreign groups, listed companies or state-owned ones,
+  a judge reading the whole portrait at once lets them through: it weighs
+  what the company does and how big it is, and the owner is one line among
+  many. Was: after the judge, a random sample of companies was read by eye and
+  some belonged to a foreign group, a listed parent or a state body. Now: ask
+  the model one question per company - independent, part of a group,
+  listed, state, or unknown, and whether it actually knows - and read every
+  answer other than "independent" by eye before the list goes out. A
+  company owned by an investment fund with no corporate parent above it
+  stays: it still buys for itself. Was, again: a judge given a portrait
+  that named listed companies and foreign groups' subsidiaries as excluded
+  still kept many of them, a sizeable share of the list.
+- **An app found by the company's name is not yet the company's app.**
+  When the list stands on "the company has its own app" and the app was
+  matched by name - a store search, a seller or developer whose name
+  contains the company's - check the owner before any text names the app:
+  the domain of the seller's or developer's website (an App Store lookup
+  returns it, a Google Play app page gives the developer's site and
+  e-mail) against the company's own website. A judge cannot catch this: it
+  sees the app's title, not its owner. Was: a sizeable share of the people
+  the judge kept stood on someone else's app - a short name inside a longer one with
+  no word boundary, an acronym inside a grocery brand, namesakes in other
+  countries. The first line of the message names the app, so each of them
+  would have opened on a fact that is false. Now: the owner check is a step
+  of the list, and a row with no app proven to be the company's leaves the
+  list.
 - **Write the user's correction down the moment it is made.** About this
   business, into that client's `rules.md`; about how outreach is done at
   all, into `business/house/rules.md`.
@@ -228,26 +355,26 @@ happen after the invite instead of before.
 By hand, a company goes into the filter as the company, not as a word:
 pick it from LinkedIn's own suggestions, which point at its page. A typed
 name is a text match. Before: five companies with common-word names typed
-in found 44,493 people, and 1 row in 25 worked at one of them; picked as
-companies, 899, and every row that showed its company was right. Schools in a people search are text matches too, and one common-word
-name spoils the whole batch. Before: a batch of 50 universities of one
-country, 19 of them with no city or country in the name ("University of
+in found tens of thousands of people, and almost none worked at one of them; picked as
+companies, a few hundred, and every row that showed its company was right. Schools in a people search are text matches too, and one common-word
+name spoils the whole batch. Before: a batch of universities of one
+country, many of them with no city or country in the name ("University of
 Management Education", "International University of Economics and
-Humanities"), returned 5 people in 25 from that country; one such name
-alone returned 0 in 25, half of them from one American university. The
-same 50 places with only the specific names returned 25 in 25 at every
-batch size from 5 to 50 - the size was never the problem. Keep a school
+Humanities"), returned only a few people per page from that country; one such name
+alone returned none from it, half of them from one American university. The
+same places with only the specific names returned only people from that country at every
+batch size - the size was never the problem. Keep a school
 only when the people it returns show that school in their education, and
 keep the country link in the portrait the profiles are read against, so a
 broken filter cannot pass strangers through. A country
-on a company search means an office there, not the head office: of 100
-software companies found "in Germany", 6 were headquartered there. Check
+on a company search means an office there, not the head office: of the
+software companies found "in Germany", only a few were headquartered there. Check
 the head office on each page, or add the country's legal form (GmbH, Ltd)
 to the search words.
 
 A recipe sent to someone else as a link carries the whole filter set in
 the address. Before: a recap planned three searches as links, and one of
-them alone ran 13,654 characters (107 schools), against Telegram's 4,096
+them alone ran over three times Telegram's limit of 4,096 characters
 per message. Drop `sessionId` and `recentSearchParam`, which belong to
 your account, shorten the rest, and check the short link leads back to the
 full address. Send one worked example and let them adapt it for the other
@@ -275,9 +402,9 @@ every one of them is read.
 
 A file the user already holds - a company-registry extract, a CRM export -
 is worth matching to LinkedIn before anyone new is bought, and its emails
-are weaker than they look. Before: in one registry extract, 28% of the
-emails were shared mailboxes (info@, office@), and
-where LinkedIn found the person behind a named email, 44% were not company
+are weaker than they look. Before: in one state's registry extract of a few
+thousand companies, many of the emails were shared mailboxes (info@, office@), and
+where LinkedIn found the person behind a named email, close to half were not company
 officers at all - lawyers, paralegals, filing agents, staff. Match the
 officers by name: with the company, or with the country they live in when
 the company is a holding LLC that nobody lists on LinkedIn. Then mark whose
@@ -285,7 +412,7 @@ mailbox each row really holds before anyone writes to it.
 
 Confirm the person through the company they work at now, not through the
 words around them. Before: taking a profile because a small brand's name
-appeared in the search result got half of a sample of twelve shops wrong -
+appeared in the search result got half of a small sample of shops wrong -
 a counselling practice sharing the shop's name, a bigger company with the
 same word, a namesake of a brand named after a person. After: read the
 profile, open the company of the current position, and take the person only
@@ -302,6 +429,21 @@ is the same failure that makes restaurants and clinics unfindable this
 way. When the segment is that young and that small, tell the user the
 probe is measuring whether the segment exists at all, not only what it
 costs, and that the draft names its exact cap before anything runs.
+
+**When the portrait sets a company condition, the search starts from the
+companies.** Size, industry, "not a vendor of X" are read on the company
+page; a people-first search pays for every person found and learns the
+company's size only afterwards. Put the country on the company, not on the
+person, so the size and the industry are checked before anyone is bought.
+Was: a people-first search for heads of IT at large companies bought many
+times more people than it kept, because most worked at small firms or at
+IT vendors. Now: the companies of the right size and industry first, their
+head of IT second, the job-change check last, with a probe of 20-30 rows
+before the volume.
+
+**A size bound on a band's edge starts at the next band.** «From 1,000»
+means 1,001+. Taking LinkedIn's whole 501-1,000 band for the one value on
+its edge doubles the pool with companies the brief excludes.
 
 ## Step 0. Get the rules from the server
 
@@ -324,6 +466,18 @@ can say "yes to all" or fix one line. Take the proposals from
 3. **The grey zone** - one rule for half-matches. "A creative agency whose
    page also offers marketing services: take. A page with no services for
    clients: leave out."
+
+   **Read the approved messages before the grey zone, never after.** Any
+   claim a message makes about the reader ("I see your fund invests in
+   X", "you back startups in Y") becomes a hard condition of the list,
+   and the grey zone cannot take anyone that claim would be untrue about.
+   A segment the sequence has no variant for stays out of the order until
+   it gets one. Was: a list plan for investors let in generalist funds
+   and angels with no stated sector "if early-stage", and added
+   ecosystem and grant leads with no portfolio, while the approved first
+   message told every fund it invests in the sector and asked about its
+   portfolio. Now: the sector must be stated on the fund or the profile,
+   and roles without a portfolio wait for their own version.
 4. **Company facts** - size as numbers from-to, founded no later than
    (only if the user named a year; propose none), countries, industries,
    product or services or any. Take industry names from `find_industries`
@@ -462,8 +616,8 @@ case with the team by itself; tell the user. The field names are in
 **Gate 2, the collection.** The range in one sentence: charged by actual
 cost inside it, never below the probe's price, never above the maximum,
 only for people who matched. Where the balance covers only part of it,
-`create_topup` returns a card payment link in whole euros, and the user
-pays it themselves. Then `continue_request`, after an explicit
+`create_topup` returns a card payment link in whole euros, and
+the user pays it themselves. Then `continue_request`, after an explicit
 yes to the maximum and carrying exactly that number. Link mode returns an
 approval link again.
 
@@ -481,6 +635,64 @@ Into Grinfi: the `import_leads` guide first, one list per segment, then
 `upload_csv` and `import_leads_from_file`. Anchor and tier as tags, the
 request id in a custom field, so a campaign can be traced back to its
 list. Check stoplists and open conversations before enrolling anyone.
+
+**When a collection keeps finding people already in the base, that is not
+the end of it.**
+1. Collect everyone who matches, and turn off the check that skips people
+   already in the base.
+2. Deliver them all into the collection's own list, moving the ones you
+   already had in, with fresh fields.
+3. Sort that list by conversation history:
+   - nobody wrote to them, or the last message is months old: they go into
+     the sequence;
+   - they are in a running sequence, or a conversation is under way: leave
+     them where they are.
+
+Was: a probe found mostly people already in the base. The search
+stopped on "almost all known" and the next step was planned as a new source.
+The person we work for answered that repeats are not a stop: they move to the
+new list and their threads are read. Now: the base sorted by its threads is
+part of the result, not a reason to stop.
+
+**Check every list for competitors before it goes into a flow, and engager
+lists first of all.** People who react to or comment on posts about tools in
+the user's own category are where the vendors of those tools gather: they
+comment to plug their own product. The fit judge reads "founder, LinkedIn,
+outbound" as a buyer. So before launch, two checks on the whole list: each
+person's company against the company stoplist the workspace already holds,
+and a separate pass over title, headline, company and the comment itself with
+one question - does this company sell what the user sells? Read the hits by
+eye before acting: the pass also flags agencies that run outreach for
+clients, and those are buyers. Was: a list of people who engaged with posts
+about an outreach tool went into a sequence with only the fit judge applied.
+A vendor's founder got the pitch and the person we work for noticed it in
+the inbox. The pass afterwards found a small share of the list were vendors, and
+some of their companies were already on the stoplist. Now: the competitor
+check is a launch step, like the dedupe.
+
+**A competitor found in a list goes into the company stoplist, not just out
+of the flow.** Competitors are companies that sell what the user sells.
+Agencies that use the same tools to run outreach for clients are buyers,
+not competitors. Put the competitor on the company stoplist with the
+company's LinkedIn id and its domain where you have them. A generic name
+like "Unify" goes in by domain only, or the name blocks unrelated companies
+too. Was: several competitors were taken off a running flow one by one and
+stayed in the base, so the next wave from the same list would have brought
+them back. Now: a company in the stoplist drops out of every flow and every
+future wave at once.
+
+**Say how many people per company the list holds; at one, recommend about
+three.** A company-level list built with one decision maker per company is
+handed over with that said in the delivery message, a recommendation of
+about three per company on average for outreach, and an offer to add them
+at the same companies or to collect new companies instead, whichever the
+user picks. Was: a competitor-users list went out with one person per
+company and nothing said about it; the person we work for asked for the
+count and the recommendation in the message itself, because one contact
+per company leaves the outreach exposed when that one person is silent or
+has left. Now: the people-per-company count and the offer to add more are
+part of every delivery of a company-level list.
+
 Without Grinfi, the request's CSV export has the same columns: hand it to
 the user.
 
@@ -505,8 +717,8 @@ Next: <sequence-architect and copywriter, anchor <A/B/C>>
 
 A signal the form has no field for, a source that does not exist, a fact
 the data cannot verify that the user insists on, or an empty probe:
-`escalate_request` opens a case with the Grinfi team, by the rule in the
-`outbound-agent` skill. Show the user exactly what goes out first and wait for a
+`escalate_request` opens a case with the Grinfi team, by the rule in
+`CLAUDE.md`. Show the user exactly what goes out first and wait for a
 yes. Later, `get_case` carries the answer, and a finished collection it
 points at can be read with `list_leads`.
 
@@ -514,8 +726,8 @@ points at can be read with `list_leads`.
 
 **Before the probe.**
 
-> Bad: names a price per lead and a total for a thousand, taken from
-> another run, before the probe.
+> Bad: "Should be a few cents a lead, so a few dozen euros for a
+> thousand."
 >
 > Good: "I cannot price this yet. It depends on how many of the bought
 > profiles actually match, and that is what the probe measures. The probe
@@ -555,3 +767,117 @@ points at can be read with `list_leads`.
   the API.**
 - **Do not promise the team anything beyond the sentence the case tool
   returns.**
+
+## Building a list by hand: four traps measured on real rows
+
+When a list is built outside the products - straight from a data provider's
+API - these four decide whether it is a list or a pile.
+
+1. **Find people by the company's PAGE, never by its name.** A name search
+   returns a company of the same name in another country, and the rows look
+   perfect until someone checks. Measured: of the rows matched by company
+   name, about a third were people at an unrelated firm abroad; the same companies
+   matched by page gave none. A provider field you expected and did not get
+   (the page link under a different key) silently turns the call into a name
+   search, so read one raw response before trusting a field name, and drop a
+   company that has no page link rather than falling back.
+2. **A country in the provider's answer may be an echo of your filter.** Ask
+   for one country and some providers stamp it on every row, including a firm
+   whose city, domain and phone all say somewhere else. Check the city, the
+   domain and the phone instead of the country field.
+3. **Collect the industries that were agreed, not the ones that search well.**
+   A list of the seller's own peers is not an audience, however clean it is.
+   Re-read what was promised in writing before the first call.
+4. **Give every segment a quota.** Filling to a round number in whatever order
+   the provider returned gives you the first segment and nothing of the rest.
+
+And after all four: **check each person's profile live before delivery.** It
+costs a fraction of a percent of the collection and it is the only thing that
+tells "they changed jobs" apart from "this was never their company".
+
+**A sample sent to a prospect carries a proof sentence for every fact.**
+Person, title, company, amount, date, city, headcount: each one is on a page
+someone opened, and the sentence that says it is copied next to the row. A
+fact without its sentence is cut, not rounded. Two traps did it in one batch:
+a helper's location field holds the PERSON's city, and it was written as the
+company's (an investment bank and a neobank both moved to the city one
+employee lives in); and a team size no source stated was added to make a line
+read better. Sources that disagree on a number mean the number stays out.
+Before the search, open the prospect's own site: a services page often says in
+plain words who is not a fit, and examples from exactly that group were sent
+once because nobody looked.
+
+## Buy the pool in chunks, and collect by the filter's own bands
+
+Three rules measured on two hand-built lists, where the cost per
+delivered row came out several times what it should be. All
+three are about the pool, not about the copy.
+
+**Buy companies in chunks sized to the quota that is left, never a pool held
+in reserve.** One run bought several hundred companies in a single pass and
+delivered far fewer rows: most paid rows were thrown away, and that waste was
+half the cost of the whole list. Decide how many rows each segment needs, multiply by about 2.5 for
+the rejects and the skew, buy that many, and stop buying the moment a segment
+is full. A provider that charges per returned row charges for the pool you
+never opened.
+
+**A headcount range the provider does not have as a filter is collected wide,
+then counted.** Most people-data providers filter headcount in bands, not by
+exact number. Asked for a range that sits inside a band, you may ask the
+client once whether the exact range matters; by default collect with the bands
+the filter actually has, then count how many of the delivered rows fall inside
+the client's range and say it plainly: the wide list costs this, the strict
+range is several times dearer per row. One run checked the exact range
+only after buying, paid for hundreds of companies, kept a few dozen, and the row came
+out several times dearer than the same route run wide.
+
+**Two clients with overlapping portraits are one collection.** Same country,
+same size band, same kind of decision maker, overlapping industries: build one
+pool, give each client their own volume and their own finishing pass. Two
+separate runs on the same market in one day paid twice for the industry they
+shared.
+
+## Words only where the source has no filter
+
+Before the first paid page, write out what the client asked for, point by
+point, and for each point check whether the source has a filter: country,
+industry by id, headcount, job title, excluded job titles, tenure in the role,
+recently changed jobs. Set those as filters. Then use words, regexes and a
+model for the part that has no filter: the shade of the offer, the client's own
+competitors, the stoplist, whatever is only visible in a description.
+
+A filter applies before the page is paid for; words apply after. One run
+asked for white-collar businesses only and sifted the industry with a regex
+over the company description, keeping a row or two out of every paid page -
+while the taxonomy had a ready-made "Professional Services"
+branch, which is what the client had described in words.
+
+Industry is the usual trap, because most sources filter it by id and not by
+name: a free-text industry quietly becomes a full-text search and overrides
+the other filters. Measured: the word "accounting" with the country set to the
+United Kingdom returned a company in Kabul. Look the industry up in the
+taxonomy, take the id, and read the hierarchy while you are there - a parent
+branch often states the client's vague wording better than any list of words.
+
+Niche words in a company search are the most expensive mistake of all, because
+every company the words drag in is paid for before anyone checks it. Measured
+on one niche (online gambling in two countries): a company search by niche
+words cost many times more per clean decision maker than a people search
+with the niche's industry id plus an AI check. The words pulled in auditors,
+hotels and a professional institute, and the company card was paid on each of
+them. If the niche has an industry id, use the industry id. If it has none
+(crypto, for example), build the company list from a public register of
+licensed firms - a national or EU register of crypto-asset service providers,
+a gaming licence list - then drop the firms that hold the licence only as a
+side line (brokers, banks), then look for the people. Never words. Get the
+route approved before the first paid call, not after the bill.
+
+People who left a country - a diaspora, "expats from X living anywhere" - are
+found by where they studied, not where they live: the school filter plus an
+exclusion of the home country. A school dictionary is often missing whole
+countries, and a list of named universities misses most people. Where the
+source matches schools by part of the name, a few dozen city and university
+words of the home countries (the capital, the big cities, the best-known
+universities) reach far more people than any list of full names. Then cut on
+the free fields before any paid check: the home country written in its own
+language slips past the location exclusion.

@@ -27,30 +27,32 @@ on LinkedIn, outsourcing about 4%, the US and UK around 6%. That is a
 by geography and industry from day one; a blended rate across four regions
 describes no campaign you are actually running.
 
-## 1. What our own LinkedIn flows showed
+## 1. Our measured LinkedIn baseline
 
-Our own flows over several months, one product, one team, one copy
-skeleton, three audience sources compared with each other. Acceptance
-denominator: invites with a closed task (actually sent). Reply
-denominator: first messages actually sent. The comparison is kept here
-in words; read your own numbers against it.
+Our own flows, about six months, one product, one team. Acceptance denominator: invites with a closed task
+(actually sent). Reply denominator: first messages actually sent.
 
 | Audience source | Anchor in practice | Acceptance | Replies to message 1 |
 |---|---|---|---|
-| Reacted to a post on our topic, ours or somebody else's | warm intent | the highest of the three | well above the cold list |
-| Wrote a post on our topic | A, signal | high | the highest, several times the cold list |
-| Cold list matching the ICP | C, segment | inside the usual cold range for Europe | the lowest |
+| Reacted to a post on our topic, ours or somebody else's | warm intent | the highest, several times the cold list | about twice the cold list |
+| Wrote a post on our topic | A, signal | about twice the cold list | the highest, several times the cold list |
+| Cold list matching the ICP | C, segment | in line with the market | the cold baseline |
 
-Reply decay by step, the same three flows: on both warm sources the
-replies fall step by step but message 4 and message 5 still return a few;
-on the cold list they fall faster and dry up by message 4.
+Reply decay by step, the same three flows:
+
+| Flow | msg 1 | msg 2 | msg 3 | msg 4 | msg 5 |
+|---|---|---|---|---|---|
+| Post authors | the highest | falls sharply | keeps falling | still returns some | almost nothing |
+| Post engagement | high | falls by about half | holds | still returns some | still returns some |
+| Cold list | low | a little lower | lower | nothing | nothing |
 
 What it says, and what it does not: the audience source moves the reply
-rate several times over with the same product, team and copy skeleton;
-acceptance follows the same order and blows past the "25 to 30% typical"
-reference on warm sources; the step that dies is message 4 and 5 on cold
-lists, while on warm lists the tail still returns a little. Sequence
-length should not be the same for both.
+rate several times over
+with the same product, team and copy skeleton; acceptance follows the
+same order and blows past the "25 to 30% typical" reference on warm
+sources; the step that dies is message 4 and 5 on cold lists, while on
+warm lists the tail still returns replies. Sequence length should not be
+the same for both.
 
 What it does not say: that a warm source is the better plan. It answers
 better per person and holds far fewer people. Cold volume against a
@@ -59,13 +61,27 @@ supplement where an audience already exists. Judge a source by leads a
 month, never by reply rate alone.
 
 Form of message 1, three other flows of the same team and the same
-senders. The rows differ by form; the last row differs by list as well:
+senders, not part of the flows above. The rows differ by
+form; the last row differs by list as well:
 
-| Form | Replies, compared |
+| Form | Replies |
 |---|---|
-| 250-340 characters, thanks for connecting, one line why you, one concrete asset, "want the link?" | the best by a wide margin |
+| 250-340 characters, thanks for connecting, one line why you, one concrete asset, "want the link?" | the most, several times the feature list |
 | Article with link sent straight away, no question | in between |
-| Product as a list of features, 700-890 characters | the lowest |
+| Product as a list of features, 700-890 characters | the fewest |
+
+**Measured again in October 2026** on the same team: eight flows, the same
+senders, two to three weeks. Each reply was read; "interested" means asked
+to see something, asked a price or a call, or said yes. "Per 100" counts
+per 100 first messages.
+
+| Finding | Was | Now | Numbers |
+|---|---|---|---|
+| Followers of a competitor's or a tool's company page | not a separate source | a warm source: it accepts and replies like post engagement, and the lists run to thousands | acceptance close to post engagement; the same message 1 got several times the replies from tool followers against a cold list by industry |
+| People already in the sender's network who never answered | treated as warmer than a cold invite | they reply at about half the rate of freshly invited people | about half, the same in each of three flows |
+| A yes/no offer of a concrete free result against a pitch with a calendar link | judged by reply rate | judged by meetings as well: the yes/no form gets several times the interest but books later | several times the interested per 100; at two weeks the calendar link had booked more meetings, some of them straight from the link without a reply |
+| The answer to a "yes" | the result plus one more qualifying question | the result plus one ask, the call or the trial | almost half the answers to a "yes" ended on another question, and each such question added another exchange before any booking |
+| The goodbye step on a cold list | expected to return a few late yeses | returns closures: useful to clean the list, not a source of meetings | dozens of replies on the fourth message of two flows, none interested |
 
 **How to pull these numbers in Grinfi:** `get_automation` for the node
 ids, then `get_flow_node_statistics` for the flow: acceptance = accepted
@@ -84,7 +100,7 @@ shows. `get_outreach_metrics` gives the workspace-level view by period;
   flow reaches someone whose last message in an existing thread is
   theirs, it stops before sending and leaves a manual task marked
   "replied", although this campaign never wrote to them. On one of our
-  own campaigns, a few days old, most of those tasks sat on the first
+  own campaigns, three days old, most of its such tasks sat on the first
   message, which had never gone out: old threads, not replies. Was: the
   paused tasks counted as the campaign's replies. Now: replies come from
   `replied` on the message nodes, or from inbound messages dated after
@@ -110,7 +126,7 @@ shows. `get_outreach_metrics` gives the workspace-level view by period;
 | Metric | Formula | Reference (verify against your own data) | Investigate below |
 |---|---|---|---|
 | Acceptance | accepted / invites sent | 20-25% on a cold list in Europe, 3-6% in the United States, far higher on warm sources | the floor of its own market |
-| Reply rate | replies / first messages sent | 5-10% cold, far higher on a warm or signal list | 3% |
+| Reply rate | replies / first messages sent | 5-10% cold, 15-30% warm or signal | 3% |
 | Positive share | positive replies / all replies | 15-30% | 10% |
 | Meetings per 1,000 invites | meetings / invites x 1,000 | about 5 in published IT-services data | - |
 
@@ -132,10 +148,10 @@ Acceptance and replies move with the market more than with the copy, so
 read every number against its geography and never blend regions in one
 campaign. Europe: 20% acceptance is normal, 25% with a precise audience
 and a good connection note. The United States: 3 to 6% acceptance is a
-normal result and 10% is exceptional; replies around 8%. Other regions
+normal result and 10% is exceptional. Other regions
 run their own way - some Central Asian and Middle Eastern markets answer
-far more often than Europe. Plan replies at 10 to 12% and treat 15% as
-good. Test each geography and niche separately before comparing them.
+far more often than Europe. Plan replies from what the first weeks of
+your own campaign measure, never from another market's number. Test each geography and niche separately before comparing them.
 
 ## 3. Core email metrics
 
@@ -156,7 +172,8 @@ your own mailboxes in the list.
 Email expectations by anchor, observed in an email-led IT-services
 context: anchor A 4 to 8% replies, readable from 150 contacts; anchor B
 2 to 3%, from 300; anchor C 1 to 1.5%, from 1,000. Do not plan a LinkedIn
-campaign from this table: LinkedIn numbers run several times higher.
+campaign from this table: LinkedIn numbers run several times higher
+(section 1).
 
 ## 4. Narrow campaigns convert better than wide ones
 
@@ -167,7 +184,7 @@ across several independent reports, not by us.
 carries that difference is how narrow the audience is, not how few people
 are in it. A campaign of 50 converts because one opening line fits all
 fifty; the same line across 2,000 people fits a tenth of them. Cutting
-one audience with one offer into five equal chunks changes nothing
+one audience with one offer into five chunks of 480 changes nothing
 about the line and buys nothing: the targeting is identical and you have
 bought yourself five queues to run.
 
@@ -223,12 +240,13 @@ and following of prospects is measured as counter-productive. In Grinfi:
 `get_health_snapshots` for the fleet, `diagnose_linkedin_browser` for one
 seat, `get_sender_limits` for the live limits (the snapshot lags a day).
 
-Two things the rotation does not do for you, both seen on our own
-seats in one week:
+Two things the rotation does not do for you, both measured on our own
+fleet in one week:
 
 - **A throttled seat keeps receiving people.** Smart limits pulled two
-  seats down to a few invites a day, and the campaigns kept routing new
-  people to both: hundreds of invites queued, weeks of waiting. Was: nobody read the live limit rows. Now: read
+  seats down to a few invites a day, and the campaigns kept
+  routing new people to both: hundreds of invites queued, weeks of
+  waiting. Was: nobody read the live limit rows. Now: read
   `get_sender_limits` for every seat once a week, and take a throttled
   seat off the list of senders for new people. To move its queue, take
   only the people who have received nothing yet, cancel them, and
@@ -239,12 +257,24 @@ seats in one week:
   an empty list of people - the platform drops the empty condition and
   restarts every cancelled task that matches the rest, which brought back
   people we had removed on purpose.
-- **Rotation by load starves a seat whose message queue is full.** A
-  founder's seat, messaging its own large network, got a small fraction
-  of the invites each of the others got in the same week, and its daily
-  invite limit sat unused. Now: such a seat gets its own entrance into the
+- **Rotation by load starves a seat whose message queue is full.** The
+  founder's seat, messaging its own large network, got a small fraction of the
+  invites each of the others got in a week, and its daily invite limit
+  sat unused. Now: such a seat gets its own entrance into the
   campaign, with only itself as the sender and only people outside its
   network.
+
+**A seat new to the team is not always a new account: ask whether it came
+warmed before proposing to cut its limits.** Was: two seats connected on
+the same day went live at 20 invites a day with the platform's warm-up
+switched off, their profiles only weeks old by member number, on a team
+where new accounts had dropped out recently; read as fresh
+accounts, they were proposed a cut to six a day, and the user answered
+that both were rented accounts that came warmed and the limits were right.
+Now: read the limit rows of a new seat before people are routed to it;
+when the warm-up is off, ask in one line whether the account came warmed -
+rented seats usually do - and leave the limits alone on a yes. An account
+the client opened themselves starts at five to seven a day.
 
 ## 8. Multichannel attribution
 
@@ -283,18 +313,18 @@ the list. Measure these two before touching targeting or copy.
 **Leak one: accepted, never written to.** Count the people who accepted the
 invite and have no first message yet, and how many days each has waited.
 Acceptance is the moment of interest; a first message that arrives a week or
-two later lands on a stranger again. Measured on a live campaign: most of
-the people who had accepted had not been written to yet, and many of them
-had waited longer than a week. The senders' daily capacity was going into new invites
+two later lands on a stranger again. Measured on a live campaign: of all
+acceptances, only a small share had been written to and most were waiting, half of them
+longer than a week. The senders' daily capacity was going into new invites
 while the people who had already said yes queued behind them.
 
 Fix the order, not the volume: the first message to someone who just
 accepted outranks a new invite. Target one to two days from acceptance.
 
 **Leak two: leads delivered, nobody works them.** Count how many of the
-replies the client's own sales actually answered. On the same campaign, only
-a small share of a month's leads were worked - the rest included people who
-sent their own booking link and were left without an answer. No amount of new audience fixes this,
+replies the client's own sales actually answered. On the same campaign, most
+of a month's leads were never worked - including people who sent their own booking
+link and were left without an answer. No amount of new audience fixes this,
 and collecting more while it is true is wasted money.
 
 A related habit worth naming to the client: when a lead has already offered
@@ -303,10 +333,10 @@ a step that loses part of them. Link given, meeting booked.
 
 **Compare audiences by leads per 100 first messages, not by reply rate.**
 Reply rate flatters a small warm list and hides a list nobody has written
-to. On that campaign a fresh, correctly built list returned several times
-the leads per 100 messages of the client's largest older collection, and
-several older lists produced many messages and no leads at all - they were
-spending the invite limit the new list needed.
+to. On that campaign a fresh, correctly built list returned several times the
+leads per 100 messages of the client's largest older collection, and several
+older lists produced a large volume of messages and zero leads - they were spending the
+invite limit the new list needed.
 
 | Symptom | Most likely cause | Who |
 |---|---|---|

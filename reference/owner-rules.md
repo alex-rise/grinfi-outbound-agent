@@ -1,4 +1,4 @@
-# Owner rules: 38 corrections from real drafts
+# Owner rules: 40 corrections from real drafts
 
 Corrections made by the people whose name was under the text, across
 several businesses, on drafts that had already passed every other check
@@ -99,8 +99,9 @@ user's, these are everyone's.
     on the call or after the click.
 32. A technical company reads as technical. If the reader could take the
     message for reputation management, marketing or consulting, the
-    second sentence names what the team actually does: "an engineering
-    team, we fix, rework and extend what is already live". Offer to fix what users complain about; the rating, the
+    second sentence names what the team actually does: "a mobile
+    development team, we fix, rework and extend apps that are already
+    live". Offer to fix what users complain about; the rating, the
     retention and the reviews are consequences, never the promise. Do not
     swap cause and effect.
 
@@ -113,8 +114,8 @@ user's, these are everyone's.
 14. Sell the difference, not the list of services. "Bookkeeping, payroll,
     sales tax" is every accountant; who answers, what you do yourselves,
     the packaged price, the personal alongside the business is one firm.
-15. Open softly and like a person: "I noticed your app sits at 3.1 while
-    similar ones sit around 4.2". Not a dry analyst's report, not a punch
+15. Open softly and like a person: "I noticed your app sits at {rating}
+    while similar ones sit around {average}". Not a dry analyst's report, not a punch
     at the pain. Cut the sentence that explains their pain back to them
     ("that is the number every new customer sees"): they know.
 16. Write no exit paths into your own text. "Whether we work together or
@@ -129,6 +130,13 @@ user's, these are everyone's.
     quietly stopped growing" becomes "no longer offered to users on new
     versions, which slows down installs". A first message rarely needs
     more than 450 characters.
+
+39. A reply written for one thread speaks in the voice of the person
+    whose profile sends it, with that person's grammatical gender. An
+    admission is singular: "I pointed you the wrong way", not "we". The
+    "we" rule stays for templates shared by several senders, where the
+    gender is unknown. Was: an apology from a woman's profile said "we",
+    though the reader knows exactly who is writing.
 
 ## Follow-ups and the close
 
@@ -159,8 +167,13 @@ user's, these are everyone's.
     deadlines, whatever costs the reader users beyond what message 1
     already named.
 38. Take time pressure from the platform's deadline, never from your own
-    offer expiring. Not "free until the end of the month" but "starting
-    now still leaves time to make the store's deadline".
+    offer expiring. Not "free until {date}" but "starting now still
+    leaves time to make the store's deadline".
+
+40. After the reader has watched a walkthrough video, the next step is
+    examples on their own market or a trial with a first collection, not
+    a call to show the same thing again. Was: a follow-up to a sent video
+    offered a 30-minute demo; the owner asked why a demo after the video.
 
 ## How copy is reviewed
 

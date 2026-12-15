@@ -65,8 +65,8 @@ not a press release.
 
 ## What the sequences that worked had in common
 
-Across several niches, languages and offers, the sequences that
-produced meetings shared this shape. It is a pattern to
+Across several niches, languages and offers, the
+sequences that produced meetings shared this shape. It is a pattern to
 check a draft against, not a template to fill.
 
 | Element | How it was done |
@@ -77,7 +77,7 @@ check a draft against, not a template to fill.
 | Ease of entry | "two minutes to connect", "no software changes", "no staff training" |
 | A free first step | a diagnostic with what you get from it, an audit of one specific thing, a link to try it, a guide |
 | Calendar | a booking link in the first or second message, on a service |
-| A link to an article | only if it opens the article. Behind an email form the reader sees a form, not what was promised, and writes back "where is the article?" - one of the first replies to our own campaign was exactly that. Ungate the page, or say in the message that a short form comes first |
+| A link to an article | only if it opens the article. Behind an email form the reader sees a form, not what was promised, and writes back asking where the article is - this happened on our own campaign. Ungate the page, or say in the message that a short form comes first |
 | Message two | the process in steps with a timeframe, a case with numbers, a demo link or a one-minute video |
 | Message three | a new angle: an observation and a question, a blog and an open door, a wider audience, safety, a direct contact |
 | Closing question | open, about their plans |
@@ -88,7 +88,7 @@ check a draft against, not a template to fill.
 apologies, "hope you're well", emojis, metaphors, blame aimed at a
 current contractor, closed questions, or "just a reminder".
 
-## Six more, each from a draft that was corrected
+## Seven more, each from a draft that was corrected
 
 **The promise belongs to whoever writes.** "I" can only promise what the
 person whose profile it is will actually do. From a team profile or a
@@ -103,24 +103,23 @@ terminology as a separate skill, never about how well they speak.
 
 **In a two-language market, the language of each message is chosen.**
 A title in Russian does not mean the reply comes in Russian. Was: a
-campaign in a two-language country written in Russian drew many replies
-saying they did not speak Russian, only English; the same chain
-rewritten in English worked. Now: decide the language per country, and where a
-country splits, per person. Kazakhstan, where Russian is still the
-common business language, gets Russian. Uzbekistan gets Russian only
-when the person's profile lists Russian, English otherwise. That is two
+campaign in a country where Russian is a second language, written in
+Russian, drew many replies from people who read only English; the same
+chain rewritten in English worked. Now: decide the language per country,
+and where a country splits, per person. A country where Russian is still
+the common business language gets Russian. Where it is fading, Russian
+goes only when the person's profile lists Russian, English otherwise. That is two
 chains, and the list routes each person into one of them by a field set
 at collection. The senders' profiles may stay in English: the profile
 is read once, the message is what gets answered.
 
 **Verify a number taken from the client's own document.** One client's
-material gave a tax rate that the law itself contradicted. It goes out
+material gave a tax deduction rate the law did not support. It goes out
 under their name, and the reader checks.
 
 **A public norm beats an invented case, and an example with a sum beats
-one without.** A sum in money, a count of customers served, a timeline
-cut from years to months, a share "up to" a ceiling, "two minutes to
-connect" - each one real and from the client's approved material.
+one without.** A sum in dollars, a count of partners, a timeline cut from
+years to months, "up to N%", "two minutes to connect".
 
 **Corporate vocabulary is anything the owner of a small business would
 not say out loud.** "Ecosystem", "leverage", "generate savings", "capex",
@@ -131,8 +130,23 @@ using jargon in the one above it.
 hours to a day or two after the invite is accepted, never the same
 minute; the follow-up on day four or five; the next a week after that. On
 a cold list the invite plus three messages is the whole sequence. The
-best anti-nudge we have seen opens by refusing to be one: "not going to
-just nudge - one observation instead", then an open question.
+best anti-nudge we have seen opens by refusing to be one and offers one
+observation instead, then an open question.
+
+**A line generated from list data is about the person, not about you, and
+never quotes the data.** A model asked for a personal first line from a
+row of profile fields writes the same template again and again. Was:
+"I'm reaching out because...", "As Head of X at Company, you may be the
+right person to...", a title copied word for word in another language,
+the headcount range from the database ("a 501-1000 person organization",
+"from 10,000 employees"), 140-190 characters in one sentence. Now: start
+from the fact about them, one short sentence under about 120 characters,
+the title said by meaning in the language of the message, no numbers from
+the data (headcount, dates, ranges read as a database export, the same
+way an exact appointment date does), and no offer inside the line - the
+offer is the next sentence, written by whoever sends. Check the generated
+lines by code for the banned openers and for numbers, not only by eye:
+the model drifts back to them when nobody counts.
 
 ## How to edit this file
 

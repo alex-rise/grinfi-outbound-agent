@@ -16,9 +16,8 @@ These hold on every step of this skill.
 - **Nothing that costs money or reaches a stranger leaves without an
   explicit yes to the exact amount or the exact action.** One yes covers
   one action: never a second action, never a second product. The only
-  pre-approved things are the two standing exceptions in the rules that
-  never bend, in the `outbound-agent` skill: load it first if this session
-  does not have it yet.
+  pre-approved things are the two standing exceptions named in
+  `CLAUDE.md`.
 - **Never invent a fact or a number.** Unknown means ask, or mark it
   unconfirmed. Invented personalisation is visible to the reader and it
   costs the profile it was sent from its acceptance rate for weeks.
@@ -82,14 +81,13 @@ Cold outreach to a portrait is the plan. It needs no audience, no content
 and no reputation, and it is the only source that can keep a sender pool
 fed for months.
 
-Our own flows, one product, one team, one copy skeleton, compared with
-each other:
+Our own flows, one product, one team, one copy skeleton:
 
 | Source | Accepted | Replied to message 1 | People it can supply |
 |---|---|---|---|
-| Reacted to a post on the topic, ours or a competitor's | the highest | well above the cold list | as many as reacted, no more |
-| Just posted on the topic | high | the highest, several times the cold list | a few a week, then it stops |
-| Cold list on the portrait | the usual cold range | the lowest | as many as the portrait holds |
+| Reacted to a post on the topic, ours or a competitor's | highest | high | as many as reacted, no more |
+| Just posted on the topic | high | highest | a few a week, then it stops |
+| Cold list on the portrait | lowest | lowest, a fraction of the warm sources | as many as the portrait holds |
 
 1. Rank sources by leads a month, never by reply rate. Leads a month =
    people the source can supply x accepted x replied x the share that
@@ -108,6 +106,52 @@ each other:
    is a fork the user can walk into, and it ends in content marketing.
    Say you start from the portrait; bring the comparison when they ask
    for it, or when the answers show they already post.
+6. When the business already has paying customers, the portrait starts
+   from them, read by account, not by mailbox. Two traps found on a real
+   base of paying accounts: the payer address is often `billing@` or
+   `accounting@`, so the buyer is the account owner, not the payer; and
+   one company can hold several accounts, one per sales unit. Several
+   accounts of one company means the product spreads inside it - the
+   other units of companies that already pay are a warm segment of their
+   own, before any cold one.
+7. "The topic" in the table is the buyer's topic, not the seller's craft.
+   The post engagers in it were buyers because our posts were about their
+   own job. Was: for a seller of app development, the plan was to take the
+   people who engage with posts about mobile development and to look for
+   requests in the comments. Measured on a month of posts: of the
+   people who engaged with posts about frameworks, hiring developers and
+   "looking for an app developer", most were developers, the rest mainly job
+   seekers and agencies; almost none could buy. Of the posts
+   "looking for an app developer", none came from a business that needed
+   an app: they were vacancies, freelancers and agencies. Of the
+   comments, none asked for a team. Posts on the buyer's side of the same
+   subject (growing an app, store rules, a founder launching their app)
+   had a real share of decision makers among engagers. Now: before a post
+   source goes into the plan, name whose job the posts are about and read
+   the titles of one post's engagers. Count only the decision makers.
+   Their need is still checked on the company, not taken from the like.
+8. When almost anyone in the role is a buyer, the list's value is the
+   reason to write, not the targeting. A business whose buyer is any
+   member of a broad profession (every coach who wants to grow, every
+   fractional executive) has no qualitative variable left to filter on,
+   so a tighter filter buys it nothing. Was: such a business got a small batch of
+   commenters on competitors' posts, part of them judged fit, and answered
+   that finding leads was not the interesting part. What it valued was
+   opening each conversation on that person's own comment, and it asked
+   for a draft of that message next. Now: for a broad buyer, hand over
+   each row with the comment and the post it answers, plus a drafted
+   first message built on that comment. Measure the delivery by drafts
+   the user sends with little or no editing, not by the share that fits.
+9. A like may pick the list; it writes the first line only when the post
+   states a problem the reader could have. Read the post before opening
+   on it. A joke, a personal story, a congratulation, or any post by
+   someone the reader knows personally collects likes out of friendship,
+   and "you recently liked a post about X" then reads as a misread
+   person. Was: a first message opened on a like of a post about where a
+   business should put spare money; the reader answered that the author
+   was a friend, the post was a joke, and she had no money to place. Now:
+   for those posts the opener is the role or the company's own event, and
+   the like stays out of the text.
 
 ## Step 2. The picker, when the user does not know who to reach first
 
@@ -163,8 +207,8 @@ Never invent one - no event and no verifiable fact means C, said openly.
 One campaign, one anchor.
 
 **A fact you cannot see on the person is not a dead end when the company
-carries it.** A founder's company registered abroad does not appear in
-their profile; the company register and the company page do. That is the
+carries it.** A founder's company registered abroad does not appear in their
+profile; the company register and the company page do. That is the
 companies-first route of `segments`: find the companies on what is
 verifiable about them - country, size, year of registration - and take
 their people from there. Say that, not "LinkedIn does not have it". Reach
@@ -195,8 +239,7 @@ and hides a segment track that returns nothing.
 **A partner or white-label track is its own campaign on one sender, not a
 share of the list.** The ask was to split the outreach between direct
 buyers and agencies that could resell or subcontract; the person we work
-for gave the partner track a single sender and the direct buyers all the
-others.
+for gave the partner track one sender and the direct buyers the rest.
 Partners say yes readily and forget by next week, so the track is proved
 on five or six partners kept warm by hand before it is scaled, and at
 scale it needs someone whose job is the partners. It is never the main
@@ -246,19 +289,34 @@ decisions are read by eye before a wave goes out.
 
 **A buyer's title at a company that sells to consumers is still not a
 buyer.** Was: after those title rules, a top-up wave was checked by
-reading 50 people at random, and only a few looked wrong. Reading every
-person in the wave found far more, and the largest group was not a title
-problem at all: owners and marketing heads of businesses that sell to
-consumers - cafes, retail chains, consumer apps, betting. Then titles with
-no budget (account and client roles, operations, PR, boards, experts,
-teachers, editors, "Product Owner", "Owner Representative"), the
-self-employed whose company field says so, associations and state
-companies, and, in a list built on agency words, in-house marketers,
-affiliate traffic teams and a competitor's staff. Now: title words catch the second group only; whom the company
+reading a random sample, and only a few looked wrong. Reading
+every person in the wave found far more, and the largest group
+was not a title problem at all: owners and marketing heads of businesses
+that sell to consumers - cafes, retail chains, consumer apps, betting.
+Then titles with no budget (account and client roles, operations, PR,
+boards, experts, teachers, editors, "Product Owner", "Owner
+Representative"), the self-employed whose company field says so,
+associations and state companies, and, in a list built on agency
+words, in-house marketers, affiliate traffic teams and a competitor's
+staff. Now: title words catch the second group only; whom the company
 sells to decides the first. A wave that has no judge's answer to "does
 this company sell to businesses" is read in full before it goes out, and
 the people turned away are moved where the next wave cannot pick them
 again, so nobody reads them twice.
+
+**A filter of title words also turns buyers away, and a headline is not
+the title at this company.** Was: a role check matched the words of its
+title list literally and rejected a head of group IT, a head of commercial
+and CRM at a restaurant chain, senior vice presidents and a directeur
+général - a sizeable share of the rejections on one wave were buyers. A live
+people search then classed people by their headline, and a sizeable share
+of the picks were people whose headline named their own consultancy or another
+employer while the network still listed them at the company. Now: class
+titles by meaning in the company's own language (the head of a function,
+the local words for managing director, IT and marketing), read the
+rejected titles by eye before a wave goes, and take the title from the
+person's position at this company in the live profile, never from the
+headline.
 
 ## Step 7. Capacity and channel
 
@@ -273,9 +331,9 @@ downstream is measured against capacity, not against the size of the ICP.
   out of people to write to, not limit-capped.
 - **People already connected to a sender skip the invite and land on its
   message limit.** Was: waves were routed by invites alone, and a large
-  network on one seat put its first circle straight onto message 1 -
-  hundreds of people waited there behind the seat's daily message limit,
-  weeks of queue before the follow-ups add to it. Read the message queue of each
+  network on one seat put its first circle straight onto message 1 - hundreds of
+  people waited there behind the daily message limit, weeks of sending
+  before the follow-ups add to it. Read the message queue of each
   seat, not only the invite queue, before a wave goes to it.
 - **Email:** mailboxes x 25 a day x 20 working days, divided by emails per
   sequence. Three mailboxes on a five-email sequence is about 300 contacts
@@ -283,9 +341,9 @@ downstream is measured against capacity, not against the size of the ICP.
 
 **Say how long the market lasts at the planned pace, before the pace is
 chosen.** Capacity times weeks against the size of the addressable market
-is the number that decides whether more senders are worth buying: forty
-profiles at full speed empty a market of 7,000 in under three weeks and
-then stand with nothing to send. Where the market size is unknown, say
+is the number that decides whether more senders are worth buying: a large
+pool of profiles at full speed empties a market of a few thousand in weeks and
+then stands with nothing to send. Where the market size is unknown, say
 so and let the probe measure it rather than guessing.
 
 Channel by addressable market: above 10,000 accounts, email-led; 2,000 to
@@ -297,25 +355,42 @@ email in support, and no tests on a list that small.
 how many of them are on LinkedIn at all.** Take the client's own list of
 known buyers and look each one up; the share with a person or a page there
 is the share the channel can reach. Was: LinkedIn outreach was discussed
-with a logistics company whose buyers are small importers and traders; of
-the companies that ship with them every month, only a small share had any
-trace on LinkedIn and almost none had a company page. Going through the
-people did not change it: the company register gave the heads of most of
-them, and LinkedIn confirmed almost none of those at their company. The
-same held for mid-size property developers taken from a public new-build
-catalogue: the register gave the head for fewer than half (a developer
+with a services business whose buyers are small trading companies; of
+its regular customers, only a small share had any
+trace on LinkedIn and almost none had a company page, while winning a client already
+cost more than an average order. Going through the people did not change
+it: the register gave the head of most of them by company code, and
+LinkedIn confirmed almost none of those at their company. The same held for
+mid-size property developers around a capital city, taken from a public
+new-build catalogue: the register gave the head for under half (a developer
 often builds through a separate company per project, so the brand's own
-entry is often the wrong one), LinkedIn showed a decision maker at almost
-none, and an email finder returned nothing. Now: the lookup comes first,
-it is cheap, and a share that low ends the LinkedIn plan before any proposal -
+entry is the wrong one about half the time), LinkedIn showed none of those
+and a decision role at only a couple, and an email finder returned
+nothing for the names it was given. Now: the lookup comes first, it costs
+cents, and a share that low ends the LinkedIn plan before any proposal -
 those buyers are reached where they ask for the service, by phone or in
 the chats of their trade.
 
-Two or three contacts per company, in parallel, offset by about five
-days, from different senders, each with an anchor for their own role.
+Two or three contacts per company, in parallel and at the same time (the
+senders' rotation spreads them), each with an anchor for their own role.
+Holding colleagues back to space them out costs weeks and bought nothing
+the person we work for could see; it is done only when asked for, and
+the sequence architect sets it before anyone goes in.
 Persona switching inside one sequence is never a step: a person first
 contacted at step 4 receives a fourth touch as a first message. With one
 contact per company you cannot tell "wrong person" from "wrong company".
+
+**At a large company the top person and the owner of the function both
+go in, never one instead of the other.** Was: a month of cold outreach on
+a fact about each company's customer app went to founders and chief
+executives everywhere; the only positive replies were a few heads of large
+companies forwarding the message to their head of digital, and a few more
+people answered that the app was not theirs. The audit proposed writing
+to the head of digital instead of the chief executive; the person we work
+for asked to write to both, because whoever does not answer, the other one
+may, up to three or four people per company. Now: above about a hundred
+people, the head of the function the offer touches sits beside the top
+person on the list.
 
 ## Step 8. Where the list comes from
 
@@ -357,12 +432,11 @@ result, one line per step with its status.
 
 **When the user asks which source answers best** - and only then, not before.
 
-> Bad: "People who react to your posts reply far more often, so start
-> there."
+> Bad: "People who react to your posts reply more than twice as often as a cold list."
 >
 > Good: "People who react to your posts answer far better, but there are
-> about forty of them a month and then it stops. The cold list answers
-> less often and holds four thousand people. Start with the cold
+> a few dozen of them a month and then it stops. The cold list answers
+> about half as well and holds thousands of people. Start with the cold
 > list, and run the reactions beside it as a second campaign so the
 > numbers stay separate."
 

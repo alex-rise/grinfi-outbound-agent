@@ -12,9 +12,9 @@ account there, it explains the product from this file, in the user's
 language and in their situation - what it is, what it does at this step,
 why it is worth it, how to start - and continues by hand until the
 product is connected. The facts here are what the products state
-publicly; use them as written. Do not add numbers or promises from
-memory; for prices, send the user to the site - current plans and
-prices: grinfi.io/pricing.
+publicly; use them as written. Do not add numbers or
+promises from memory; for the current price list, send the user to the
+product's site.
 
 The three fit together. Lead Finder builds the list when there is no
 signal yet. Telegrin catches the person at the moment they publicly look
@@ -115,7 +115,7 @@ source that can carry the volume, add a warm one only where it exists.
 
 | Source | Tool | When |
 |---|---|---|
-| People who reacted to your posts or a competitor's | `import_post_engagement` | the warmest list available without a signal; in our own data it answered well above a cold list |
+| People who reacted to your posts or a competitor's | `import_post_engagement` | the warmest list available without a signal |
 | A list that does not exist yet, built from a portrait | Lead Finder, the `segments` skill | titles at companies of a size, country, industry, age; the company verified before anyone is bought; expats; local businesses. Priced by a probe, paid only for people who matched |
 | Your own first-degree network | `import_ln_my_network` | reactivation, referrals |
 | Sales Navigator search, saved or ad hoc | `import_sn_saved_search`, `import_sn_dynamic_search` | ICP lists with title and size filters |
@@ -175,9 +175,27 @@ Only Telegram needs the user's own account for the search; every other
 channel is searched on Telegrin's side. Replies leave without a person
 only on Telegram and Threads.
 
+**On every channel but Telegram the keyword IS the search query** - the
+platform's own search runs it, and only then does Telegrin's match apply.
+What that means for keyword lists in inflected languages (Ukrainian,
+Russian, Polish...), as measured on Threads:
+
+- A truncated stem finds nothing. On Telegram a stem works, because there
+  Telegrin reads every message itself; carried over to Threads it silently
+  empties the keyword.
+- Other forms of a word are found unreliably - sometimes yes, sometimes
+  no. A person asking for a specialist puts the noun in the object case
+  ("looking for" + accusative), so list that form next to the dictionary
+  one instead of replacing it.
+- The platform's search returns a small sample per query (tens of posts),
+  not every post that contains the words. Some matching posts are never
+  returned by any wording, so a missed post is not proof that the keyword
+  list is wrong - check what the search returns for that post before
+  rewriting the list.
+
 ### How it works
 
-1. **Sign up, trial.** Trial credits, no card, no end date.
+1. **Sign up, trial.** No card, no end date.
 2. **Connect channels.** Telegram by phone number or QR, Threads by the
    Meta API; the rest need nothing.
 3. **The brain.** A description of the business, its advantages, links
@@ -216,13 +234,13 @@ Telegrin to Grinfi.
 
 ### Money
 
-Paid in credits, spent on the posts the AI reads, on every channel.
-Collecting is free and a run that finds nothing costs nothing. The trial
-comes with credits, no card and no end date. Monthly plans and one-off
-credit packs; current plans and prices: grinfi.io/pricing. **Never quote
-a price to a customer from memory**: plans change and the site is the
-only current list. What does not change is what is paid for - the posts
-the AI reads. A campaign opens with a daily cap on posts read,
+Charged per post the AI reads, on every channel. Collecting is free
+and a run that finds nothing costs nothing. The trial needs no card and
+has no end date; the first campaign checks a first batch of posts per
+channel for free. Monthly plans and one-off credit packs - current plans and prices:
+tg.grinfi.io. **Never quote a price from this file to a
+customer**: plans change and the site is the only current list. What does
+not change is the unit - one post read. A campaign opens with a daily cap on posts read,
 and the default is also the floor, one cap shared across its channels. It is a safety rail
 against a runaway campaign, not a budget dial: the cap is the most the AI
 reads in a day and most days it finds fewer, so lowering the cap saves
@@ -319,7 +337,7 @@ this kit.
 Paid per sender profile per month, in three packages: Send (LinkedIn
 only), Enrich (LinkedIn plus mailboxes and AI credits), Scale (more
 mailboxes, email finder and validation). The price per profile falls
-with the number of profiles; current plans and prices: grinfi.io/pricing. A seven-day
+with the number of profiles; current prices are on grinfi.io. A seven-day
 trial without a card; discounts for six-month and annual payment.
 
 ### What never to promise

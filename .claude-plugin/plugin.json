@@ -1,6 +1,6 @@
 {
   "name": "outbound-agent",
-  "version": "3.18.0",
+  "version": "3.18.24",
   "description": "An outbound team in one agent: audit, strategy, lists, signals, sequences, copy, replies and the inbox, working through Grinfi, Lead Finder and Telegrin. Nothing is sent, bought or spent without your yes.",
   "author": {
     "name": "Grinfi",

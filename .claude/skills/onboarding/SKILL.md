@@ -18,9 +18,9 @@ message.
 **Name the client before anything else.** Every file this skill writes
 lives in `business/clients/<client>/`, one folder per business you work
 for. Take the name from the request or from the website you are about to
-read; a short slug, lower case, no spaces - `acme`, `northwind`, `globex`.
+read; a short slug, lower case, no spaces - `acme`, `northwind`, `bikevo`.
 Say which client you are starting, in one line, in their words - "starting
-Globex as a new client, kept separate from the rest" - never the path of
+Bikevo as a new client, kept separate from the rest" - never the path of
 the folder you made. Working for one business only means one client, and
 nothing else changes.
 
@@ -39,9 +39,8 @@ These hold on every step of this skill.
 - **Nothing that costs money or reaches a stranger leaves without an
   explicit yes to the exact amount or the exact action.** One yes covers
   one action: never a second action, never a second product. The only
-  pre-approved things are the two standing exceptions in the rules that
-  never bend, in the `outbound-agent` skill: load it first if this session
-  does not have it yet.
+  pre-approved things are the two standing exceptions named in
+  `CLAUDE.md`.
 - **Never invent a fact or a number.** Unknown means ask, or mark it
   unconfirmed. Invented personalisation is visible to the reader and it
   costs the profile it was sent from its acceptance rate for weeks.
@@ -330,7 +329,7 @@ from".
 
 > Bad: "What do you sell and at what price?"
 >
-> Good: "From your site: a monthly subscription per seat, sold to
+> Good: "From your site: a subscription at 49 euros a seat, sold to
 > marketing teams of 10 to 50. Right, or is the site out of date?"
 
 ## What not to do

@@ -26,9 +26,8 @@ These hold on every step of this skill.
 - **Nothing that costs money or reaches a stranger leaves without an
   explicit yes to the exact amount or the exact action.** One yes covers
   one action: never a second action, never a second product. The only
-  pre-approved things are the two standing exceptions in the rules that
-  never bend, in the `outbound-agent` skill: load it first if this session
-  does not have it yet.
+  pre-approved things are the two standing exceptions named in
+  `CLAUDE.md`.
 - **Never invent a fact or a number.** Unknown means ask, or mark it
   unconfirmed. Invented personalisation is visible to the reader and it
   costs the profile it was sent from its acceptance rate for weeks.
@@ -76,9 +75,9 @@ the last column and say in one line what it costs.
    where every step opens with a new reason reads like three campaigns
    from three strangers.
 3. People buy from people. Each step is a new angle, never a repeat.
-4. Length follows the audience source. On our cold lists messages 4 and
-   5 returned next to nothing; on warm lists the tail still returned a few
-   replies. Cold list: invite plus three messages, maximum.
+4. Length follows the audience source. On our cold lists message 4 and
+   message 5 returned no replies; on warm lists the tail still
+   returned some. Cold list: invite plus three messages, maximum.
    Warm or signal list: up to five touches.
 5. Branches matter more than length. Four steps with smart branches beat
    eight steps that ignore behaviour.
@@ -190,6 +189,21 @@ lists. One active request per person at a time; a different note on the
 retry; at most three attempts or the number of accounts, whichever is
 lower. Rotation is not the first fallback. Email is.
 
+**Which seat takes a new person is a setting of the flow's entry, not a
+script.** Grinfi offers three: an even spread across seats (`fair`), a
+seat with no prior contact with this person (`new_sender`), and a seat
+that already talked to them (`prior_engagement`). For a list where some
+people already know a seat, `new_sender` is the one to pick. Before: the
+plan was to pin each company to one seat by hand, with one entry per
+seat; the person we work for said the spread did not matter, only that a
+new seat came first, and the entry setting did that in one field.
+
+**People who already had a conversation with any seat leave the list
+before the flow, whether they answered or not.** Count them across every
+seat: Grinfi keeps one marker per seat on a contact, and reading only the
+first marker misses the seats behind it. Cross-check with a search on the
+message history, move them to their own list, and only then add the rest.
+
 ## Branches
 
 - **Any reply, any channel:** stop the sequence everywhere, hand to
@@ -202,6 +216,49 @@ lower. Rotation is not the first fallback. Email is.
 - **Not accepted by day 14:** email track, else rotation.
 - **Silent after the last step:** close, re-queue after 60 to 90 days when
   a new signal appears (new job, new post, new round).
+- **Already talked to, on any account:** the first node of the flow is a
+  condition on the lead's history - "LinkedIn message sent" or "LinkedIn
+  message replied", with no sender in the condition - and a match goes
+  straight to the end. Without a sender line the condition reads the
+  history of every connected profile; add a sender only when you mean that
+  one profile. Was: a client asked that nobody they had ever written to
+  get a cold first message, from whichever profile. Checked before
+  building: in one workspace the condition with no sender matched more
+  leads than any single profile did, and a no-send test flow pinned to
+  one profile sent a lead who had only ever talked to another profile
+  down the "already talked to" branch. On a list just uploaded, a small
+  share of leads already had such a conversation. The history exists only for
+  profiles that are connected and synced: do not add leads to the flow
+  until every profile in the pool is connected, or a conversation on the
+  missing one stays invisible.
+- **A/B test of the opening:** one flow, the split node right after the
+  invite is accepted, and only the messages that differ live inside the
+  branches. Both branches then join one shared tail (the service offer,
+  the goodbye). Was: two copies of the identical last two messages, one
+  per branch; the person we work for redrew it in the editor - nothing
+  is learned from testing two copies of the same text, and one tail is
+  one place to edit. The split node's own counts give the comparison.
+  Same senders, same timing, same entry for both halves, or the test
+  measures the senders instead of the words.
+
+## Before a win-back: match against current customers by person, not by email
+
+A list of people who "left" is built from accounts, and one human often
+has several: an old cancelled one and a new paying one under another
+address, or a colleague whose company pays now. Matching only by email
+misses both. Before the first letter, drop everyone whose full name
+matches a current payer, and everyone whose work domain belongs to a
+company that pays now (free mail domains excluded). A letter that says
+"you never chose a plan" needs more: the company must never have paid on
+any account, now or before. Was: a letter asking what had stopped them
+from continuing reached a customer paying on a second address, who
+answered that he still uses the product; the check by name and domain
+then found many more such people in the list. The same day a "you never
+chose a plan" letter reached a member of a trial team whose colleague had
+paid on another account months earlier; she answered that they had chosen
+a plan, and checking against every company that ever paid dropped many
+more.
+Partners are checked by domain too: they get none of it.
 
 ## Before building: every variable, filled on a sample
 
@@ -217,6 +274,29 @@ site, a public feed.
   the list keeps only the records that have it, or the sentence is
   rewritten to stand without it. There is no third option: an empty
   variable reaches the lead as a gap or as its raw name.
+- **Filled is not the same as right: read the values, not only the
+  count.** A field can be 100% filled with the wrong kind of thing. Was:
+  a greeting name was copied from a CRM field that an older automation
+  had used as a yes-flag, so some records held "yes". The flow
+  checked only that the field existed and was not empty, and a handful
+  of leads got "Hello, yes" before one of them pointed it out. Now: a
+  name field holds a first name in the language of the message (no
+  flags, surnames, company names, Latin letters in a Cyrillic message,
+  or the wrong language's spelling of the name). Before the flow starts,
+  list the distinct values and read them.
+- **A line about your shared history is checked in every system you
+  ever wrote from.** "We never talked" or "first time writing" is true
+  only after the history of the old tool, the new tool and the inbox
+  all say so. Was: a chain to existing connections opened by saying we
+  had been connected a while but never talked, built on the new
+  tool's history alone; the move from the old tool had not carried
+  messages over, so people we had written to, and one who had got our
+  goodbye message weeks before, read that line, and some said so within
+  half an hour. Now: the opening claims only what is true for every
+  record (that we have been connected for a while), and before the
+  start each record is checked against the old tool's messages: replied
+  before, written to in the last 60 days or sent a goodbye goes out of
+  the chain.
 - **Count on the records you will send to.** Big brands, foreign
   publishers and public bodies leave at the judge; their fill rate says
   nothing about the list that goes out. On one measured list most records
@@ -234,7 +314,45 @@ site, a public feed.
   already in the queue, and those had to be rewritten one by one. When a
   message names a date, write the rewrite day into the brief when the
   flow is built, and on that day change the template and every queued
-  message.
+  message. **A queued message holds its text twice: the template and the
+  copy already filled in for that lead, and the filled-in copy is the
+  one that goes out.** Before: a dated sentence was changed in the
+  template of every queued message, the check read the template back and
+  passed, and the expired date still went out to several people over the
+  next few days. Now: change both copies and check the one that is
+  sent.
+- **A person also expires while the queue waits.** Weeks pass between
+  building a list and the invite, and people change jobs in between.
+  Before: a large share of one week's replies said the person no longer
+  worked there, from people invited weeks earlier. Now: re-read the profile of everyone
+  still waiting for an invite and take off those who left. A company that
+  renamed itself looks like a departure, so read the flagged ones by eye
+  first: on one queue a fair share of the flagged were still there.
+- **A list can be out of date on the day it is built.** Before: the
+  re-read covered only the people waiting for an invite, and a month
+  later "no longer there" was still among the commonest replies. Most
+  of those people had left months before the list was built. The people
+  search had returned them as current that same day. The CRM's
+  enrichment had reused a profile copy months old instead of reading the
+  profile again, and that copy already showed the end date. Now: a row
+  from a people search is not a read of the profile, and neither is the
+  CRM's enrichment. Read each live profile when the list is built. Read
+  it again before every wave for everyone who has not had the first
+  message, including people invited but not yet accepted. A person has
+  left when no position at that company is still open, when the newest
+  one there closed on the date a job elsewhere began, or when the
+  headline says open to work: one profile kept two entries from years
+  ago that were never closed, under a headline that said open for a new
+  position. Before (the next pass): "the newest position there is
+  closed" alone flagged people who were still there, a large share of
+  the flagged. One role had ended while another at the same company stayed
+  open, a promotion had closed the old roles on one date, a move had
+  gone to the parent that owns the product. Now: a closed newest role
+  beside an open one at the same company, with no new employer, goes to
+  a person's eyes, and so does a company missing from the profile
+  altogether, which is also how a renamed company looks. A headline that
+  says fractional or advisor goes to the same eyes. Taking someone off a
+  running flow often cannot be undone, so the eyes come first.
 - **Read reviews and posts in the language they were written in.** A
   local brand's complaints are in the local language; an English-only
   read of the same apps found almost none of them.
@@ -245,19 +363,69 @@ site, a public feed.
 - **A store or company name is not the name to write.** Store titles carry
   keywords ("Brand: Food Delivery & Deals"). Cut to the name a person
   would say, and check the cut by eye on the sample. For local businesses
-  read the whole list, not a sample: in a large list of venues a script
-  fixed the legal forms and capitals, but a noticeable share of names
-  still needed a hand cut - the service list after the name ("X Tattoo & Body
+  read the whole list, not a sample: in a list of venues a script fixed
+  the legal forms and capitals, but a fair share of names still
+  needed a hand cut - the service list after the name ("X Tattoo & Body
   Piercing", "X | Veterinary Hospital", "X Tattoo and 24hr charger
   rental"), a second business after a slash, "a Professional Corp." in the
   middle. Write the result to a new field (`company_name_clean`) and point
   the template at it; the original company field stays as it came. A name
   that cannot go into a message - a slur, a profanity, a placeholder like
   "Self-employed" or "Therapy Services" - gets a phrase that reads in every
-  sentence of the sequence ("your business"), never an empty value. Before:
-  three templates pasted the raw company field and a whole batch was one
-  click from going out with a doctor's full corporate name, in capitals
-  and with its legal suffixes, in the body.
+  sentence of the sequence ("your business"), never an empty value. After the cut,
+  flag the cleaned field by machine as well: a trademark sign, an emoji,
+  a second name in another alphabet, brackets, a subtitle after a colon
+  or a dash. Before: a cleaned list of funds still held a handful of
+  such names ("X Capital™", "X Capital" followed by its name in Chinese
+  characters, "X Kapital - " plus a runic spelling), and one went out in a
+  first message. A stylised brand that is the real name ("Y+ Ventures",
+  "z{set}") stays. Before:
+  three templates pasted the raw company field and the October batch was
+  one click from going out with "X Y, M.D., INC." in the body. A
+  name in another alphabet goes into an English message transliterated
+  (the brand's own Latin spelling, else a plain transliteration). Before:
+  a Greek newspaper's app went into an English opener in Greek capitals.
+- **The CRM's own company field is not the name you uploaded.** Grinfi
+  links each lead to a company page and rewrites `company_name` from it.
+  Before: a list of investors went in with checked fund names, and
+  read back an hour later a sizeable share of them had another name,
+  some only in case or a legal suffix, others a different company
+  altogether - the person's other job. Now: the checked name goes into
+  a custom field (`company_name_clean`) in the same upload, every
+  template points at it, and the list is read back once before the
+  flow starts.
+- **A possessive is a field of its own, never `{{company_name}}'s`.**
+  Before: an approved text said "projects in {{company_name}}'s
+  portfolio", and in a list of investment firms many of the names
+  ended in "s" - "Ventures", "Partners", "Labs" - so the message would
+  have read "X Ventures's portfolio". Now: compute the possessive
+  per record into its own field (`company_possessive`: "X Capital's",
+  "X Ventures'") and point the template at it. Count the names
+  ending in "s" on the list before deciding it does not matter.
+- **A fact about a company is true for a person only if the person works
+  there.** When people are matched to a company fact (its app, its
+  rating, its vacancy) by company name, a shared word makes false
+  matches. Examples:
+  - a candy maker with the same surname as a drug-database brand;
+  - an agency that built the app, matched in place of the client who owns
+    it;
+  - the group's subsidiary on another continent.
+
+  Confirm each match by website domain: the person's company page and the
+  fact's owner must name the same site. Where the domains differ or one
+  is missing, read the company and title by eye before the lead goes in.
+  Before: on one list of people matched to apps by company name, a few
+  matches were wrong, and all of them differed by domain. They were already
+  in a live flow; they came out before any invite went.
+- **A store rating belongs to one country.** Google Play shows a different
+  rating in each country's store, and the gap can be a full star. A "your
+  app is at 3.2" opener holds only if 3.2 is the rating in the company's
+  own country. Take the rating, the category average and the country of
+  the sentence from that one store. If that store was not read, the
+  company has no rating signal; it does not fall back to whichever store
+  found the app. Before: a batch picked the store the app was found in
+  first, and a noticeable share of the "low-rated" apps were rated well
+  above four at home.
 - **A first name is a display name, not a name.** People put emoji,
   credentials and titles into the LinkedIn first-name field ("Ing.",
   "Dr.", a laptop emoji), and some type one letter from another alphabet
@@ -266,14 +434,34 @@ site, a public feed.
   held first names like "<name> <emoji>", because reading for the buyer
   looks at the title and the company, not at the name field. Check the
   field for the whole list, not the sample: on one list of decision
-  makers, a small but real share of first names needed a fix. Flag by
+  makers, a small share of first names needed a fix. Flag by
   machine (emoji, digits, brackets and other punctuation, all capitals, a
   title before the name, more than two words, two alphabets in one name),
   fix by eye in the CRM, then render the first message on three real
-  leads, one of them a fixed name.
+  leads, one of them a fixed name. The machine flags miss two kinds of
+  bad name, so also compare the first name with the profile address:
+  - **surname first.** The surname sits in the first-name field while the
+    address reads first-name-then-surname;
+  - **not a person.** A word or a place as the name, a repeated
+    nonsense name, a franchise branch page with "Owner".
+
+  Before: on one list that had passed the machine flags, a few such
+  names were found by eye.
 
 The counts go into the sequence brief, one line per variable: filled on
 the sample, and the filter or fallback.
+
+**A variable earns its place by changing the answer.** Segments of one
+sequence differ by list first: each segment its own list, read and cut on
+its own numbers. A segment variable goes into the text only where a reader
+in that segment would answer something different, and it goes in as a
+separate version after the first numbers, not at launch. Was: a plan for
+an investor campaign varied the opening for angels, funds, family offices
+and syndicates; the owner ruled out variables for their own sake and kept
+them only where they lift the result. Two versions stayed, funds and private investors,
+because "your fund" does not hold for an angel; the other types became
+separate lists, and the one segment with a pain of its own waits as a
+candidate version until the first numbers.
 
 ## Building it in Grinfi
 
@@ -281,6 +469,13 @@ the sample, and the filter or fallback.
    model and a working example; the flow endpoint alone ignores nodes.
 2. `create_flow` with the name, the schedule (time zone and time blocks)
    and the node tree. The flow is created as a draft: nothing sends.
+   Run the flow on the senders' own working hours (`use_sender_schedule`),
+   not on a window in the lead's time zone. Before: a flow sent only
+   9 to 17 in each lead's zone, its senders worked European hours and
+   most leads sat in America, so the two windows overlapped for one to
+   three hours a day and the senders sent only a handful of invites a day.
+   Switched to the senders' hours, the queued invites went out within
+   minutes. A flow already running takes the switch without a restart.
 3. Attach the audience (contact sources: the list from the strategist) and
    the senders (`manage_flow_senders`). Check each sender with
    `check_sender_status`; a sender with an expired cookie sends nothing.
@@ -312,9 +507,93 @@ on the same step (the builder's "Restart on this node"): the wait starts
 over and nothing is sent again. Restarting from the top sends the invite
 again.
 
+A queued message also keeps its text already filled in: the variables were
+read from the contact when the task was made, so rewriting a contact's
+field reaches only messages created after it. Before: a rewrite of a
+message and of the field it quotes was about to go live, while many
+follow-ups already in the queue still carried the old text and the old
+field values. Now: after changing a step's text or a field it uses, count
+the tasks waiting on that step and rewrite their text in place, filling
+the variables the same way; that keeps their wait, where a restart would
+start it again.
+
+**A flow the builder cannot draw is a flow nobody can check.** Build
+every flow through the API in the shape of a flow that already renders in
+the builder: one entry (contact source) and the steps in one chain. Before
+the yes, compare the saved version with such a flow - the number of
+entries, which step each entry points at, no step that exists only to
+wait - or have the user open it in the builder. Was: three campaigns were
+built with twenty entries each (five senders by four waves) and the later
+waves sent through the "accepted" trigger used as a 5, 10 or 15-day timer.
+The server ran them and invites went out, but the builder drew only the
+entries and no steps; the person we work for opened a running campaign,
+saw no steps at all, and could not tell what it was sending. Now: one
+shape, checked before the start.
+
+The builder's rule underneath: every step except the end has exactly one
+way in. Two entries, or an entry and a step, pointing at the same step
+make a graph the builder will not open.
+
+**Colleagues at one company go on the same one entry, all at once unless
+the user asks otherwise.** Rotation spreads them across the senders. If
+they must go one at a time, the entry's coworkers limit does it (1 = one
+person per company runs, the others wait in "Waiting (Coworkers Limit)"
+until that one finishes) - but decide it before anyone goes in. Removing
+or raising the limit later does not release the people already waiting;
+neither does stopping and starting the flow or continuing the lead, and
+only a new flow moves them. Was: colleagues held back, first by entries
+per wave, then by a coworkers limit of 1; the person we work for saw no
+reason to hold them and wanted it to go to several people at once, and
+everyone already waiting had to be moved to a new flow. Now: all at once by
+default, a limit only when asked for, set at the start.
+
+**A person removed from a flow cannot come back into the same flow.** To
+restructure a running flow, build a new one and move people into it: stop
+the old one first so nothing goes out mid-move, move only the people who
+have not been invited yet (cancel from the old, check the cancel landed,
+then add to the new in the order they should go), and leave everyone
+already invited or further along to finish in the old one, renamed so
+nobody adds to it. Moving an invited person sends the invite again, and
+moving one who accepted can drop them at a check that ends
+already-connected people without a message.
+
+**Collapse the same name at the same company before assigning senders.**
+People keep two or three LinkedIn accounts. On upload Grinfi merges them
+into one card and keeps the sender and wave of the first one, so part of
+the plan is lost without an error. Dedupe by name plus company first, keep
+the profile that shows the current position, and check enrollment on the
+flow's own record of each person (which entry, which status).
+
 Removing a sender from a flow does not stop its queued tasks; the tool
 asks what to do with them (keep, cancel, restart). Ask the user, never
 guess: "restart" sends the first step again to those people.
+
+**When a sender is banned or slowed, move people by what already reached
+them, and size the queues by speed.** Was: a banned account was replaced
+by a new one under the same sender profile, and everything queued on the
+profile stayed there - the new account inherited the old daily limit, the
+people not yet invited, and the invites that had vanished
+with the banned account and would only ever time out. Now: restart from
+the top on a named healthy sender only the people nothing has reached yet
+and the ones whose invite was sent by the lost account; leave everyone
+already connected where they are (a new account cannot message the old
+one's connections - say how many and let the user decide). Give each
+sender a share in proportion to its daily limit, counting a new or just
+limited account at five to seven a day, so every queue ends about the same
+day, and put colleagues on different senders where there is a choice.
+
+**When the account behind a sender is swapped, restart only what reached
+people from the old account.** Was: on a seat whose account had just been
+swapped, a restart limited to work in progress missed a person who had
+accepted the old account's invite: the first message had failed with "not
+a 1st-degree connection", and the platform had marked the record failed,
+not waiting. Meanwhile the new account kept inviting from the same queue,
+several invites while the restart was being prepared. Now: count
+the old account's invites from the date the user names up to the moment
+the new account was connected, never after it; take failed records with
+no message sent together with the ones in progress; and put the step each
+person stood on into the restart filter, so whoever the new account
+reached in between is left alone.
 
 ## The sequence brief (handed to the copywriter)
 
@@ -350,7 +629,7 @@ list, the anchor and the senders. The numbers come later from
 > Bad: adds messages 6 and 7.
 >
 > Good: "Before we add any, let me read what 4 and 5 earned. In our own
-> flows they brought next to nothing, but that is one team's numbers: if yours
+> flows they brought nothing, but that is one team's numbers: if yours
 > still reply there we add, and if they do not, two more steps only burn
 > the list."
 

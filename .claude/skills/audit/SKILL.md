@@ -16,9 +16,8 @@ These hold on every step of this skill.
 - **Nothing that costs money or reaches a stranger leaves without an
   explicit yes to the exact amount or the exact action.** One yes covers
   one action: never a second action, never a second product. The only
-  pre-approved things are the two standing exceptions in the rules that
-  never bend, in the `outbound-agent` skill: load it first if this session
-  does not have it yet.
+  pre-approved things are the two standing exceptions named in
+  `CLAUDE.md`.
 - **Never invent a fact or a number.** Unknown means ask, or mark it
   unconfirmed. Invented personalisation is visible to the reader and it
   costs the profile it was sent from its acceptance rate for weeks.
@@ -123,7 +122,7 @@ put a cold list next to a warm one. Baselines and alarm lines are in
 |---|---|---|---|
 | invites a day per sender | | 20 to 30 warmed, 30 the ceiling; 5 to 7 new or restricted, growing over a month | over the line, fine, or out of people to write to |
 | acceptance | accepted / invites | Europe 20 to 25% cold; United States 3 to 6%, 10% exceptional | read against the geography |
-| replies to message 1 | replies / first messages sent | 5 to 10% on a cold list, far higher on a warm or signal list; in our own sending a short form with a micro-yes clearly beat a list of features | |
+| replies to message 1 | replies / first messages sent | 5 to 10% on a cold list, 15 to 30% warm or signal; a short form with a micro-yes gets several times the replies of a feature list | |
 | replies by step | | cold lists: next to nothing on steps 4 and 5 in our own data | |
 | positive share | positive / replies | 15 to 30%; under 10% is copy or targeting | |
 | meetings | booked / replies, held / booked | | |
@@ -155,16 +154,24 @@ the bottom ones by percent.
    that whatever can be had free, or with the money credited back, is
    a strong lead magnet and not a discount. Now: it moves forward, and
    it is never cut.
-   **The meeting people book is the one message 1 asks for.** Seen on
-   our own chains: one chain put a free audit link in message 1 and the
-   product demo in message 2, another led with an article and asked for
-   the demo only in message 3. The few bookings they got were all audits
-   and not one demo. Read
+   **The meeting people book is the one message 1 asks for.** Measured
+   on our own chains: one chain put a free audit link in
+   message 1 and the product demo in message 2, another led with an
+   article and asked for the demo only in message 3. Across all their
+   first messages and replies they booked a few audits and no demo. Read
    which call each step asks for before reading the reply rate, and when
    the user says "plenty of audits, few product calls", look there first.
+   **The sender's profile says what the messages say.** Read the
+   profile itself, not only the texts they sent, and put every proof
+   line side by side: delivery time, case count, team size, offices.
+   Was: an audit took the texts at their word, and the messages
+   promised one delivery time while the profile the
+   reader opens after accepting said another, with a different list
+   of offices too. A reader who meets two numbers believes neither.
+   Now: one true figure everywhere, fixed before any copy changes.
 3. **Sequence length against its source.** Read what each step actually
-   returned before proposing to cut it: our near-silence on messages 4
-   and 5 is one team's measurement, and other cold flows keep earning a few
+   returned before proposing to cut it: our near-zero on messages 4 and 5 is
+   one team's measurement, and other cold flows keep earning a few
    percent there. Then check that every step opens with a new reason and
    that message 1 does not fire in the same minute as the acceptance.
 4. **Sender load.** Invites a day against 20 to 30 and the ceiling of 30;
@@ -180,6 +187,18 @@ the bottom ones by percent.
    or sits in a live flow, and with the current title read live right
    before each removal: titles in a CRM go stale, and a trainee from
    years ago may own a company now.
+   Read invites a day per sender over the last week, never only the
+   totals. A sender whose invites drop to zero while its queue is full,
+   with no failed task anywhere, has hit LinkedIn's weekly invitation
+   limit: nothing errors, the queue just stops. In Grinfi the LinkedIn
+   account record carries the last time it happened
+   (`last_connection_weekly_limit_at`). Before: two rented profiles, one
+   and two months old, were set to 20 a day like the warmed ones; in
+   their fourth week both went silent with hundreds of people queued,
+   and the workspace totals looked healthy because the other senders
+   kept sending. The fix is the new-profile pace, 5 to 7 a day growing
+   over a month, and the stuck queue moved to the warmed senders, each
+   change with its own yes.
 5. **Segmentation.** One sequence for every country, title and size band;
    no tags; no numbers per segment.
 6. **Replies.** Who answers, how fast (hot within the hour, warm the same
@@ -188,21 +207,38 @@ the bottom ones by percent.
 7. **The email track.** Non-acceptances going nowhere; the main domain
    used for cold email; no ramp-up, no suppression list.
 8. **Hygiene.** Customers, open threads and refusals missing from the
-   stoplist; two senders writing to the same person.
+   stoplist; two senders writing to the same person. Count people with
+   an invite from two seats, not only messages: a new flow that takes
+   people from the queue of an older one sends a second invite while the
+   first is still pending. Before: a new chain read low acceptance
+   and was about to be judged on its copy; a large share of its list had
+   ignored an invite from another seat a week earlier. Now: anyone with an open invite is kept out of a new flow's
+   entry, and the acceptance of a new chain is read only after that.
+   And when an older flow stops getting invites because a new one took
+   the capacity, read what the older one was returning first: the source
+   that stopped may be the one that sold.
 9. **Health.** Failed sends and their error text, expired cookies,
    restricted accounts. Grinfi only.
 10. **Automated warming.** Auto-likes, profile views and follows inside
     the flows: they eat the daily limit of seats already at the ceiling
     and they lower acceptance.
-11. **Frozen queues.** On every stopped flow, read what sits in progress
+11. **Flows that end at the invite.** Read the steps of every live flow
+    before reading "left the campaign" as a drop-off. A flow with no
+    message after the invite shows its people as finished a few days
+    after the invite goes out, and whoever accepts hears nothing. Before:
+    an audit counted half of two new campaigns as "left within three
+    days, none failed"; both campaigns simply had no step after the
+    invite. Now: the fix is the missing messages, added before the
+    queued invites go out.
+12. **Frozen queues.** On every stopped flow, read what sits in progress
     on the invite node. A large old queue is dangerous: switching the
     flow back on sends all of it at once, across every profile.
-12. **Retiring old flows, in this order.** Archiving a Grinfi flow cancels
+13. **Retiring old flows, in this order.** Archiving a Grinfi flow cancels
     everyone still inside it, and a stopped flow keeps its people out of
     every new flow until it is archived. Before: one workspace kept two
-    stopped flows that held a large queue of invites never sent and many
-    people who had accepted and never got a single message, all of them
-    locked out of the new flows. So: read the people still waiting for their invite
+    stopped flows that held tens of thousands of invites never sent and hundreds of people who
+    had accepted and never got a single message, all of them locked out
+    of the new flows. So: read the people still waiting for their invite
     and move the ones who fit into the current flows first; close entry
     on old flows that are still sending messages and let them finish;
     archive the rest. Do not keep a flow alive for its withdrawals alone:
@@ -291,6 +327,15 @@ and site, nothing from the inbox - then `escalate_request`, reason
 `other`, the audit in the ask. Say only what the tool returns; the answer
 comes back through `get_case`. On a no, or on silence, never repeat it.
 
+**A written audit the client reads is a to-do list, not a report.**
+Page one is the ranked list of changes: what to do, why, when. Then one
+change per page: their own text as it is now, the rewritten text beside
+it, and three or four short lines on what changed. What already works
+goes into one short "keep as is" block. Was: an audit laid out by topic,
+each section a grid of advice cards; the person we work for opened it
+and could not tell what to do first. A finding without a before and an
+after is commentary.
+
 The full audit - every check, the numbers behind every finding, what each
 costs them, the hand path, the assumptions - goes into
 `business/audit-<date>.md` so the next audit can compare. Every past
@@ -323,10 +368,9 @@ correcting you, and never a second time.
 
 **When the workspace shows a number that cannot be true.**
 
-> Good: "The dashboard says acceptance is over 1,000%, which means it is
-> counting against the wrong base. I am taking acceptance from the flow
-> nodes instead: 46 accepted out of 200 invites sent, 23%. Ignore the
-> dashboard on this one."
+> Good: "The dashboard says acceptance is over 1,000%, which means it is counting
+> against the wrong base. I am taking acceptance from the flow nodes
+> instead, and that is the number in the table. Ignore the dashboard on this one."
 
 **When they are not on Grinfi.**
 
