@@ -233,6 +233,17 @@ offer to "put the meeting in yourself". A booked lead gets one confirming
 line and nothing else until the meeting: no "send us a few lines before
 the call".
 
+**Once the lead names a time, or says the link did not work, book it
+yourself.** Put the meeting into the host's calendar at that time, write the
+call context into the booking's notes for the host (who, where the lead came
+from, what matters to them, what we offer, what not to promise), and send one
+line: booked for that time, the invite is in your mail, say if it does not
+suit. Never send the calendar link again. Was: a lead wrote that booking
+through the link had not worked and named the hours that suited her; three
+emails followed, each with the link again, and she wrote that so many moves
+over agreeing a time made her doubt the product. The person we work for:
+ask the time and book it ourselves.
+
 **A lead who asks to be phoned instead gets the reason and the same link.**
 Name who runs the call and why it is on video: the audit or demo is worked
 through on screen. Do not move it to the phone at a time you pick. Was: a
