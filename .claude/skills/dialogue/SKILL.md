@@ -244,6 +244,21 @@ emails followed, each with the link again, and she wrote that so many moves
 over agreeing a time made her doubt the product. The person we work for:
 ask the time and book it ourselves.
 
+**A link sent and nothing booked two working days later: ask for the time.**
+One line asking which day and hour suit them and the email for the invite;
+when they name it, book it yourself as above. A warm lead (asked the price,
+a demo or a trial, said "interesting") is followed up this way, not on the
+weekly rhythm of a cold one. Was: an audit of 65 dialogs run by an
+assistant found eight warm leads who got a booking link and then nothing;
+none of them booked on their own.
+
+**Before writing that something happened, check that it did.** A call, a
+registration, a delivered file: look at the calendar (held, not a no-show),
+the product's own records and the thread, then write. Was: a follow-up
+opened "after the demo" to a lead who had missed the call through illness,
+and three leads were asked whether they had signed up when the answer was
+one lookup away.
+
 **A lead who asks to be phoned instead gets the reason and the same link.**
 Name who runs the call and why it is on video: the audit or demo is worked
 through on screen. Do not move it to the phone at a time you pick. Was: a
