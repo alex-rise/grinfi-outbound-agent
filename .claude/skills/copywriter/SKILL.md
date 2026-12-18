@@ -308,6 +308,20 @@ finding is something you see, not measure - an outdated look, a site that
 sells the place worse than its own listing on a marketplace, a broken
 phone layout, a brand that looks different on every page.
 
+**No finding is not a reason for a second, colder template.** The same
+read that looks for the finding also gives a plain fact about the company,
+so every company gets the one template, and only its first line changes:
+the finding where there is one, the fact where there is not. Was: the
+companies without a finding, about half the list, got a separate opener
+built on an open hypothesis about how the whole segment works; it fitted
+any company, and the reviewer asked whether it would bring a single lead.
+Now: the first line is a fact the reader knows about themselves and
+can check in a second ("saw that you run three resorts on the coast"),
+taken from their own site at collection time. Where even that is missing,
+drop the line, never fill it with a guess. A finding is framed as what
+would work better and how to see it yourself ("opened your site on my
+phone, and..."), not as "your site is bad".
+
 **Follow-ups.** Every next message is a new angle: a number, a case in
 one picture, a process in steps, the second product, an observation. The
 same thought in other words does not land the second time either. Keep
