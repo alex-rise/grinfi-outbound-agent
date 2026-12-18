@@ -297,6 +297,17 @@ message, the message says how the answer was got so the reader can
 repeat it, and a finding that survives the assistant's own search goes
 first.
 
+**The problem named in line one is one the sender's own service fixes.**
+A finding that is true but belongs to someone else's trade invites the
+reply "so who fixes that?" and sends the reader elsewhere. Was: a list of
+openers for a studio that designs websites led with page speed and a
+booking button that hands guests to a third-party engine - fixes for a
+developer and a booking vendor; the reviewer sent it back: the problems
+have to be ones their business solves. Now: for a design studio the
+finding is something you see, not measure - an outdated look, a site that
+sells the place worse than its own listing on a marketplace, a broken
+phone layout, a brand that looks different on every page.
+
 **Follow-ups.** Every next message is a new angle: a number, a case in
 one picture, a process in steps, the second product, an observation. The
 same thought in other words does not land the second time either. Keep
