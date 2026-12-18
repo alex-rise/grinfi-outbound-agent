@@ -245,6 +245,16 @@ on five or six partners kept warm by hand before it is scaled, and at
 scale it needs someone whose job is the partners. It is never the main
 source in the first plan, even when partners already bring work in.
 
+**The partner is an adjacent business, not one of the same trade.** Two
+firms that sell the same service each wait for the other to hand over
+clients, and neither does. Was: a design studio wrote to other design
+studios offering to team up on big projects; the reviewer pointed out that
+both sides would sit and wait for each other's clients. Now: the partner
+is a business whose clients need the service and who does not sell it
+itself - for a design studio, a marketing agency or a development team
+without designers in the same niche - and the message says plainly who
+keeps the client and who does the work.
+
 Everything else is read, not split. Country, company age, title, source,
 sender: put them on the contact as tags and slice the report by them.
 Splitting the sending to get a readable report is work the tags already
