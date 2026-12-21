@@ -308,6 +308,21 @@ sentences each, three lines for this week, the 3x table in at most six
 rows, at most three questions. Under 600 words. Everything that does not
 fit is in the file, and the message says so.
 
+**A written review for a client opens on the offer and the examples.**
+Page one after the cover: the ways to work together, each with its price
+in the client's own units. Page two: real rows - a handful of named
+companies, what was found on each, and the first line that would go to
+them - with one whole message. The findings about what runs today come
+after, as detail. Was: a ten-page review walked through every change in
+order and kept the prices on the last pages; the person we work for read
+it and could not tell what was being offered or to whom we would write.
+Now: offer with prices first, examples second, the rest behind them.
+
+**The call a review offers is for questions, not for setup.** On it you
+collect what the review could not see - goals, average deal, best
+markets, who else can give a sending profile - and agree what to start.
+The configuring is done after the call and shown when it is ready.
+
 ```
 AUDIT - <company>, <period>
 The headline: <one number with its denominator, against its baseline, and what it means>

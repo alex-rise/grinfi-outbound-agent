@@ -773,6 +773,14 @@ points at can be read with `list_leads`.
 When a list is built outside the products - straight from a data provider's
 API - these four decide whether it is a list or a pile.
 
+A website guessed from a company name is checked against the person
+before anything is said about that site. Two companies share a name more
+often than it seems. Was: a store check on a client's list opened the
+site of a consumer brand, while the person on the list worked at a fund
+with the same name; the finding nearly went into the client's examples.
+Now: the domain comes from the person's company page, or the guess is
+matched to the person's role and industry first.
+
 1. **Find people by the company's PAGE, never by its name.** A name search
    returns a company of the same name in another country, and the rows look
    perfect until someone checks. Measured: of the rows matched by company
