@@ -322,6 +322,21 @@ drop the line, never fill it with a guess. A finding is framed as what
 would work better and how to see it yourself ("opened your site on my
 phone, and..."), not as "your site is bad".
 
+**A platform deadline goes into line one as what it hits on this reader's
+own page.** When a platform the reader runs on retires something by a
+date, look for what the retirement touches in the public code of their
+page - the old scripts, widgets or tags still loaded - and open on that
+count, store by store. The bare date sent to everyone is a newsletter;
+the count on their own store is a finding they can check in a minute.
+Was: a development team's second message told every store owner that a
+store platform stops running an old kind of script on a given date, the
+same line for all. Now: a read of the page source of a couple of dozen
+stores from their own list showed that most still loaded several apps
+the old way, named in the code, so the first line became "five apps on
+your store still load that way" and the free step became the list of
+which ones to update. Check the platform's own page for the date the day
+you write, and say the app makers may move in time on their own.
+
 **Follow-ups.** Every next message is a new angle: a number, a case in
 one picture, a process in steps, the second product, an observation. The
 same thought in other words does not land the second time either. Keep

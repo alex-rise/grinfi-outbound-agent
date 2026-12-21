@@ -115,7 +115,23 @@ companies hire, they do not look for a contractor. Now: the moment a
 company needs outside hands - a new product head in the first months, a
 startup that has just raised with no technical founder, a product launched
 on an old site. Hiring on the client's side is a good signal only when the
-seller replaces that manual work with software.
+seller replaces that manual work with software. One exception holds: a
+contract, freelance or part-time role for that skill says the company
+wants outside hands now, so keep the vacancy channel to those employment
+types. Was: a development team's vacancy campaign was about to be offered
+as its main source on full-time roles at salaried rates, against this
+rule; the contract roles in the same feed were the only ones worth a
+message.
+
+Public posts asking for that kind of studio come mostly from people who
+cannot pay it. Was: a month of a development team's own feed on one
+short-post network, nearly all its credits, brought first-time sellers,
+marketplace makers and other developers offering the same service, and
+a 30-day check of two more networks on buyer phrases found the same:
+discussions, news digests and sellers, with a handful of real owners.
+Now: posts stay a small side campaign in the language where owners do
+ask, and the budget goes to lists of working businesses with a reason to
+write.
 
 A role title catches every company hiring it, not only the client's niche.
 Read the company names and quote the share that fits, never the total. Was:
