@@ -286,6 +286,17 @@ quiet. A first fix sent the whole audit in writing; the person we work for
 corrected it: the full audit on a call, a short piece in writing as the
 reason to book.
 
+**A lead who asks "what if it does not work" gets the rhythm, not a
+promise.** No result is guaranteed in any marketing, and saying so plainly
+reads as honest. What you can commit to is the work: a strategy session at
+the start with a plan of hypotheses for several months, a weekly report in
+a shared chat, a short monthly meeting to sum up and agree the next steps,
+and a changed segment, offer or text when a hypothesis does not work. Was: a
+draft offered an hour-long monthly deep-dive plus refunds and re-collection
+at our cost; the person we work for cut it to a 30-minute monthly check-in
+and "we watch the numbers and change what does not work" - commitments he
+had not approved stay out of the text.
+
 **A deck goes out with the booking link in the same message.** Someone
 who asks for the deck has asked for the call in a slower form; answer with
 both. Not "looking forward to your thoughts", not "happy to jump on a call"
