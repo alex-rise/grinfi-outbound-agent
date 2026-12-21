@@ -274,14 +274,17 @@ closed on a question about their process. In close to half of such answers
 that cost one more exchange before anyone booked. The person we work for: once we
 send the result, the message ends on the call or the trial.
 
-**The free step goes out in the form the lead asked for.** A lead who
-answers "send it by email" or "record a short video" has said yes to the
-offer; sending it that way, with the call as the closing ask, is the next
-step. Refusing the format to force the call is a no to his yes. Was: a
-founder answered a free store audit offer with "can you email me or record
-the audit?", the reply said audits are only walked through on a call and
-sent a booking link, and the thread went quiet. Now: record the audit, send
-it, end on the booking link.
+**A lead who asks for the free step in writing gets a short part of it in
+writing, and the full one on the call.** The call stays the goal: a free
+audit exists to sell, and it sells on a call. But a yes answered with
+only a condition goes quiet. So send two or three findings in the form he
+asked for (email, short video), and end on the booking link for the full
+walk-through. Was: a founder answered a free store audit offer with "can
+you email me or record the audit?", the reply said audits are only
+walked through on a call and sent a booking link, and the thread went
+quiet. A first fix sent the whole audit in writing; the person we work for
+corrected it: the full audit on a call, a short piece in writing as the
+reason to book.
 
 **A deck goes out with the booking link in the same message.** Someone
 who asks for the deck has asked for the call in a slower form; answer with
