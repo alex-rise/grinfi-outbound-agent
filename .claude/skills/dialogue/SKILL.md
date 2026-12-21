@@ -274,6 +274,15 @@ closed on a question about their process. In close to half of such answers
 that cost one more exchange before anyone booked. The person we work for: once we
 send the result, the message ends on the call or the trial.
 
+**The free step goes out in the form the lead asked for.** A lead who
+answers "send it by email" or "record a short video" has said yes to the
+offer; sending it that way, with the call as the closing ask, is the next
+step. Refusing the format to force the call is a no to his yes. Was: a
+founder answered a free store audit offer with "can you email me or record
+the audit?", the reply said audits are only walked through on a call and
+sent a booking link, and the thread went quiet. Now: record the audit, send
+it, end on the booking link.
+
 **A deck goes out with the booking link in the same message.** Someone
 who asks for the deck has asked for the call in a slower form; answer with
 both. Not "looking forward to your thoughts", not "happy to jump on a call"
