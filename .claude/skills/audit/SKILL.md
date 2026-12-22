@@ -139,6 +139,17 @@ the bottom ones by percent.
    leads a month, not by reply rate, and never prescribe a content-based
    source to someone who does not post. Are anchor and tier on the
    contacts, so the campaign can be sliced?
+   **Ask for the people they already wrote to and open every profile
+   before you judge the texts.** Sort them into fits, does not fit (with
+   the reason) and could not be checked; an unread profile is not a
+   refusal. Was: the segment name said one niche, and the rows held other
+   industries, the wrong roles, ten people from one company and invented
+   employers, while the person kept testing texts that no longer mattered.
+   Then look for a reason to write again among the ones who fit: somebody
+   changed role since the first message, or their product has a visible
+   problem now. For an app that is its rating and its reviews in the
+   store of the country where it is used, never in the store you happen
+   to search.
 2. **The anchor of message 1.** What does the first sentence stand on -
    an event, a data point with a comparison, a narrow-segment pattern, or
    the sender's years, headcount and client count? The last is no anchor
