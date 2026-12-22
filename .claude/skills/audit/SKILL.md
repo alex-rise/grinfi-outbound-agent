@@ -329,6 +329,12 @@ order and kept the prices on the last pages; the person we work for read
 it and could not tell what was being offered or to whom we would write.
 Now: offer with prices first, examples second, the rest behind them.
 
+**An offer says what the price includes, never what you do not promise.**
+Was: a price card ending on a line that no result is guaranteed, next to a
+paid extra nobody had asked for. A disclaimer about something never claimed
+only plants the doubt. Now: the card lists the work already inside the
+price. The honest answer about results is given when the client asks.
+
 **The call a review offers is for questions, not for setup.** On it you
 collect what the review could not see - goals, average deal, best
 markets, who else can give a sending profile - and agree what to start.
