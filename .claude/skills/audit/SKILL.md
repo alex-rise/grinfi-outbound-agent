@@ -329,22 +329,6 @@ order and kept the prices on the last pages; the person we work for read
 it and could not tell what was being offered or to whom we would write.
 Now: offer with prices first, examples second, the rest behind them.
 
-**An offer says what the price includes, never what you do not promise.**
-Was: a price card ending on a line that no result is guaranteed, next to a
-paid extra nobody had asked for. A disclaimer about something never claimed
-only plants the doubt. Now: the card lists the work already inside the
-price. The honest answer about results is given when the client asks.
-
-**A small first wave is not a test.** Was: the review advised starting
-with the few dozen people who have the strongest reason and deciding by
-their answers. That few rarely gives enough conversations to judge
-anything. Now: recommend the option that carries a full month of volume,
-and let the strongest reason go first inside it.
-
-**Name the problem, not the detail beside it.** Was: a line about empty
-columns in the client's file. Now: the audience is collected badly, with
-the share that fits. One fact and one action per line, nothing twice.
-
 **The call a review offers is for questions, not for setup.** On it you
 collect what the review could not see - goals, average deal, best
 markets, who else can give a sending profile - and agree what to start.
