@@ -118,6 +118,30 @@ about to rewrite its strategy.
 A role open ninety days or more is a different thing: a stuck hire. That
 is anchor B, a data point with a comparison, not a tier 1 signal.
 
+**A trigger on the client's own list is a candidate, not the choice.** A
+client who hands over a portrait often lists ten triggers and marks some
+as strong. Before one of them is collected, put each through three
+questions:
+
+1. Does the event make them buy this service, or replace it? A company
+   hiring the specialist whose work the client sells is solving the need
+   in-house.
+2. Does the client already find these companies without you? Then a list
+   of them shows nothing, however clean the rows are.
+3. Can the client's buyer's problem be seen from outside, on the company
+   itself? That beats an event that only hints at it.
+
+Then show the person you work for the pick in three lines - which trigger,
+why it makes this buyer buy, what was turned down - before the first paid
+search.
+
+Was: an agency that runs a channel for online shops sent its portrait with
+a table of triggers. The list was built on shops hiring an in-house person
+for that same channel, because the table called it strong and it was the
+easiest to collect. On the call the agency had said it finds those
+vacancies itself with no trouble. The person we work for threw the list
+out. Now: the easiest source to collect is the first one to doubt.
+
 ### Reading a job board
 
 Measured on the two largest boards of one country: a month of postings for
@@ -186,8 +210,9 @@ the gap right now, and the hiring question above applies: drop the agencies
 and recruiters, then write to the person who owns the hire.
 
 Was: search social posts first and report what turned up. Now: for a
-company-to-company service, start from brands posting the role on job
-boards and use social posts as colour. Social search earns its place where
+company-to-company service, a role on a job board shows who has the budget
+and the gap, but it opens a list only after the three questions in "The
+hiring question" above; social posts stay colour. Social search earns its place where
 people do ask in public: freelance work in local-language communities, where
 a week of posts in one niche gave dozens of requests.
 

@@ -206,6 +206,13 @@ segment. C is the default for most of any list and a legitimate track.
 Never invent one - no event and no verifiable fact means C, said openly.
 One campaign, one anchor.
 
+**The client's own list of triggers does not make the choice for you.**
+Run each through the three questions in "The hiring question" of that
+reference: does it make them buy or replace the service, does the client
+already find these companies alone, is the problem itself visible from
+outside. Name the pick and what you turned down before anything is
+collected.
+
 **A fact you cannot see on the person is not a dead end when the company
 carries it.** A founder's company registered abroad does not appear in their
 profile; the company register and the company page do. That is the
